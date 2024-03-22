@@ -18,6 +18,11 @@ Wij werken met Github om ons werk te delen en te merge. Wij werken hierbij met p
 * **Developer**: Timo Zandbergen
 
 ### Artist
+* ****: Nisa Mese
+* ****: Luca Vermeulen
+* ****: Julia Immink
+
+ 
 
 ### Standup/Standdown
 
