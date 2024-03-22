@@ -1,1 +1,1 @@
-Welcome to the Burrow wiki!
+[_**Pipeline**_](https://github.com/LeonBoussen/Burrow/wiki/Pipeline)
