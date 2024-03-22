@@ -7,10 +7,6 @@
 
 Wij hebben als team gekozen om in Unreal Engine te gaan werken omdat het een krachtiger engine is en het uiteindelijk ook beter helpt om een mooiere game neer te zetten. Ook werken de Developers liever in deze engine omdat het wat stabieler is dan Unity. 
 
-### Github
-
-Wij werken met Github om ons werk te delen en te merge. Wij werken hierbij met pull requests die goedgekeurd moeten worden door de Lead Developer. De reden waarom wij werken met pull requests werken is omdat je duidelijker kan zien als je merge conflicts heb en het hierdoor ook makkelijker op te lossen is zodat je geen problemen krijgt binnen in de game. Ook is hiermee werken overzichtelijker voor het hele team. Als de taak (Userstory) af is dan gaat de developer een pull request aanmaken om te merge met de Main branch. Wij bespreken meestal samen wanneer we een pull request willen goedkeuren omdat we die vaak gelijk nodig zijn of in de game willen hebben om te laten zien. Het moment dat de bestanden in de pull request niet gemerged kunnen worden, dat kan dan liggen aan dat er teveel errors zijn die niet opgelost kunnen worden binnen deze request, dan gaan de Lead Developer en de Developer die deze request heeft aangemaakt samen zitten om te bespreken om te kijken voor een oplossing. 
-
 ### Onze rolverdeling bestaat uit:
 ### Developers
 
@@ -23,7 +19,21 @@ Wij werken met Github om ons werk te delen en te merge. Wij werken hierbij met p
 * ****: Luca Vermeulen
 * ****: Julia Immink
 
- 
+### Github
+
+Wij werken met Github om ons werk te delen en te merge. Wij werken hierbij met pull requests die goedgekeurd moeten worden door de Lead Developer. De reden waarom wij werken met pull requests werken is omdat je duidelijker kan zien als je merge conflicts heb en het hierdoor ook makkelijker op te lossen is zodat je geen problemen krijgt binnen in de game. Ook is hiermee werken overzichtelijker voor het hele team. Als de taak (Userstory) af is dan gaat de developer een pull request aanmaken om te merge met de Main branch. Wij bespreken meestal samen wanneer we een pull request willen goedkeuren omdat we die vaak gelijk nodig zijn of in de game willen hebben om te laten zien. Het moment dat de bestanden in de pull request niet gemerged kunnen worden, dat kan dan liggen aan dat er teveel errors zijn die niet opgelost kunnen worden binnen deze request, dan gaan de Lead Developer en de Developer die deze request heeft aangemaakt samen zitten om te bespreken om te kijken voor een oplossing. 
+
+### Trello
+Om overzichtelijk onze taken te bekijken gebruiken wij als team Trello. In onze Trello zetten wij: 
+* Product Backlog
+* Sprint Backlog
+* To Do's
+* Doing
+* Done
+* Pull Requests
+* Merged
+* Sprint Retrospective 
+In onze product backlog staan alles Userstories die wij voor onze game willen gaan maken. Onze Userstories bestaan uit globale onderdelen van ons project. In onze sprint backlog zetten wij alle Userstories in die we in de huidige sprint maken. Deze Userstories bespreken wij aan het begin van een nieuwe sprint samen met het team. Ook kiezen wij aan het begin van de sprint aan welke Userstory je zou willen werken, wij maken hier vervolgens To Do's van. In onze Doing zetten wij onze gemaakte To Do's waarmee we op dat moment mee bezig zijn. Het moment dat je een To Do af heb zet je deze in Done. Als een Userstory af is maak je een Pull Request aan op git en zet je de Userstory in Trello in het mapje Pull Request. Als de Pull Request is goedgekeurd is en gemerged is word het in het mapje Merged gegooid. Aan het einde van elke sprint gaan wij reflecteren over hoe de sprint is verlopen en dat vullen wij vervolgens in onze het mapje Sprint Retrospective.
 
 ### Standup/Standdown
 
