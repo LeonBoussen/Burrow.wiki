@@ -1,5 +1,6 @@
 # Pre Production
 
+
 ## Afspraken
 
 ### Engine 
@@ -27,6 +28,17 @@ Wij werken met Github om ons werk te delen en te merge. Wij werken hierbij met p
 ### Standup/Standdown
 
 Wij hebben besproken als team om elke ochtend om 09:15 een standup te houden in ons examen lokaal. Wij bespreken hier alles samen wat we gaan doen voor deze dag, en het moment dat er vragen zijn bespreken we dat ook meestal tijdens dit moment. 1 van onze teamgenoten noteert dit elke ochtend in onze Github bij de wiki in de standup file ( link standup ). Ook doen wij aan het eind van de dag een stand down dit is meestal rond 15:30 en hier vertellen wij wat we de dag hebben gedaan en hebben we hier ook genoeg tijd om ons werk te laten zien wanneer we iets moois gemaakt hebben of feedback nodig hebben. 
+
+# Production
+
+## Afspraken
+
+### Art
+### Modeling
+### Animations
+### Versiebeheer
+### Scripting ( link naar code conventies ) 
+
 
 
 
