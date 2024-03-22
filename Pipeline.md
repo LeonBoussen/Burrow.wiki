@@ -33,6 +33,7 @@ Om overzichtelijk onze taken te bekijken gebruiken wij als team Trello. In onze 
 * Pull Requests
 * Merged
 * Sprint Retrospective 
+
 In onze product backlog staan alles Userstories die wij voor onze game willen gaan maken. Onze Userstories bestaan uit globale onderdelen van ons project. In onze sprint backlog zetten wij alle Userstories in die we in de huidige sprint maken. Deze Userstories bespreken wij aan het begin van een nieuwe sprint samen met het team. Ook kiezen wij aan het begin van de sprint aan welke Userstory je zou willen werken, wij maken hier vervolgens To Do's van. In onze Doing zetten wij onze gemaakte To Do's waarmee we op dat moment mee bezig zijn. Het moment dat je een To Do af heb zet je deze in Done. Als een Userstory af is maak je een Pull Request aan op git en zet je de Userstory in Trello in het mapje Pull Request. Als de Pull Request is goedgekeurd is en gemerged is word het in het mapje Merged gegooid. Aan het einde van elke sprint gaan wij reflecteren over hoe de sprint is verlopen en dat vullen wij vervolgens in onze het mapje Sprint Retrospective.
 
 ### Standup/Standdown
