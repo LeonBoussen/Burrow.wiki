@@ -1,1 +1,33 @@
-Pipeline
+# Pre Production
+
+## Afspraken
+
+### Engine 
+
+Wij hebben als team gekozen om in Unreal Engine te gaan werken omdat het een krachtiger engine is en het uiteindelijk ook beter helpt om een mooiere game neer te zetten. Ook werken de Developers liever in deze engine omdat het wat stabieler is dan Unity. 
+
+### Github
+
+Wij werken met Github om ons werk te delen en te merge. Wij werken hierbij met pull requests die goedgekeurd moeten worden door de Lead Developer. De reden waarom wij werken met pull requests werken is omdat je duidelijker kan zien als je merge conflicts heb en het hierdoor ook makkelijker op te lossen is zodat je geen problemen krijgt binnen in de game. Ook is hiermee werken overzichtelijker voor het hele team. Als de taak (Userstory) af is dan gaat de developer een pull request aanmaken om te merge met de Main branch. Wij bespreken meestal samen wanneer we een pull request willen goedkeuren omdat we die vaak gelijk nodig zijn of in de game willen hebben om te laten zien. Het moment dat de bestanden in de pull request niet gemerged kunnen worden, dat kan dan liggen aan dat er teveel errors zijn die niet opgelost kunnen worden binnen deze request, dan gaan de Lead Developer en de Developer die deze request heeft aangemaakt samen zitten om te bespreken om te kijken voor een oplossing. 
+
+### Onze rolverdeling bestaat uit:
+### Developers
+
+* **Scrum Master**: Damon Jellema
+* **Lead Developer**: Leon Boussen 
+* **Developer**: Timo Zandbergen
+
+### Artist
+
+### Standup/Standdown
+
+Wij hebben besproken als team om elke ochtend om 09:15 een standup te houden in ons examen lokaal. Wij bespreken hier alles samen wat we gaan doen voor deze dag, en het moment dat er vragen zijn bespreken we dat ook meestal tijdens dit moment. 1 van onze teamgenoten noteert dit elke ochtend in onze Github bij de wiki in de standup file ( link standup ). Ook doen wij aan het eind van de dag een stand down dit is meestal rond 15:30 en hier vertellen wij wat we de dag hebben gedaan en hebben we hier ook genoeg tijd om ons werk te laten zien wanneer we iets moois gemaakt hebben of feedback nodig hebben. 
+
+
+
+ 
+
+
+
+
+
