@@ -48,7 +48,8 @@ Wij hebben besproken als team om elke ochtend om 09:15 een standup te houden in 
 ### Modeling
 ### Animations
 ### Versiebeheer
-### Scripting ( link naar code conventies ) 
+### Scripting 
+[_**Code Conventies**_](https://github.com/LeonBoussen/Burrow/wiki/Code-Conventions)
 
 
 
