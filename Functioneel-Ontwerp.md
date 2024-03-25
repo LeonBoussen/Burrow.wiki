@@ -9,6 +9,9 @@ Als de Hunter van bijvoorbeeld team 1 niet verteld waar de items liggen word het
 
 De Defender kan de Hunter stoppen door hem te slaan met een schep, op het moment dat hij geslagen wordt dropt de item die hij vast had en word hij terug gestuurd naar het begin van de map. De Defender kan op dat moment de item die gedropt is oppakken en verstoppen. 
 
+***
+
+
 ### Game Interaction
 
 * Actie:			**De Defender slaat de hunter (met de gegeven schep).**
