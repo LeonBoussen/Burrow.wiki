@@ -1,3 +1,8 @@
 [_**Home**_](https://github.com/LeonBoussen/Burrow/wiki)
 ## Game Beschrijving
 
+Onze game bestaat uit 4 players. Je speelt een 2 tegen 2 waarbij beide teams een Hunter en een Defender hebben. De bedoeling van het spel is om 3 items te collecten en terug te brengen naar jou base. Deze items Spawnen in aan het begin van het spel op een random locatie. 
+
+De Defenders kunnen de items niet zien maar de Hunters dus wel, hiervoor zorg je ervoor dat de communicatie een belangrijk onderdeel is van dit spel. Als de Hunter van bijvoorbeeld team 1 niet verteld waar de items liggen word het lastiger voor de Defender van team 1 om de andere Hunter van team 2 te stoppen. Het moment dat je als Hunter een item heb opgepakt van de tegenstander moet je terug lopen na de verzamelpunt en heb je vervolgens 1 punt. Het eerste team dat alle 3 de items heb binnen gehaald wint het spel. 
+
+De Defender kan de Hunter stoppen door hem te slaan met een schep, op het moment dat hij geslagen wordt dropt de item die hij vast had en word hij terug gestuurd naar het begin van de map. De Defender kan op dat moment de item die gedropt is oppakken en verstoppen. 
