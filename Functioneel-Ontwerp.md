@@ -18,6 +18,7 @@ De Defender kan de Hunter stoppen door hem te slaan met een schep, op het moment
 * Gevolg:		**De geslagen Defender gaat terug naar spawn.**
 
 ![](https://github.com/LeonBoussen/Burrow/blob/master/DocumentatieFiles/Functioneel%20Ontwerp/Flowchart.png)
+nog een foto van het design van de map 
 
 
 
