@@ -19,8 +19,16 @@ De Defender kan de Hunter stoppen door hem te slaan met een schep, op het moment
 
 ![](https://github.com/LeonBoussen/Burrow/blob/master/DocumentatieFiles/Functioneel%20Ontwerp/Flowchart.png)
 nog een foto van het design van de map 
-
-
-
-
 nog uitleggen hoe je samen kan spelen bijvoorbeeld alleen in het echt of kan je ook online van verschillende internet
+
+## Core Gameplay
+* Defender en de Hunter kunnen allebei lopen door de Burrow met WASD
+* De Hunter kan items oppakken met (F of erdoorheen lopen) vervolgens zie je op je beeldscherm linksboven dat je het item heb opgepakt en het verdwijnt ook in de wereld.
+* Bij het verzamelpunt kan de Hunter een item droppen die hij heb opgepakt en dat doet hij met G. 
+* De Defender kan de Hunter slaan met een schep dit doet hij met door zijn linker muis knop te klikken, je kan verder slaan door ingedrukt te houden of snel door te klikken, de snelheid van het slaan is wanneer de slaan animatie is voltooid.
+
+## Items
+
+## UI
+Elke menu hier ook uitleggen
+
