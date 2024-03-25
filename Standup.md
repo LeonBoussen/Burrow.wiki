@@ -9,10 +9,10 @@ Luca
 * Gamedoc maken voor gesprek met opdrachtgever en art opzoeken voor ideeén
 
 Julia
-* art opzoeken voor ideeén
+* Art opzoeken voor ideeén
 
 Leon
-* ziek
+* Ziek
 
 Timo
 * Documentatie Func Ontwerp
