@@ -8,3 +8,16 @@ De Defenders kunnen de items niet zien maar de Hunters dus wel. De Hunter kan de
 Als de Hunter van bijvoorbeeld team 1 niet verteld waar de items liggen word het lastiger voor de Defender van team 1 om de andere Hunter van team 2 te stoppen. Het moment dat je als Hunter een item heb opgepakt van de tegenstander moet je terug lopen na de verzamelpunt en heb je vervolgens 1 punt. Het eerste team dat alle 3 de items heb binnen gehaald wint het spel. 
 
 De Defender kan de Hunter stoppen door hem te slaan met een schep, op het moment dat hij geslagen wordt dropt de item die hij vast had en word hij terug gestuurd naar het begin van de map. De Defender kan op dat moment de item die gedropt is oppakken en verstoppen. 
+
+### Game Interaction
+
+* Actie:			**De Defender slaat de hunter (met de gegeven schep).**
+* Gevolg: 	        **De Hunter gaat terug naar spawn en het item dropt.**
+	
+* Actie:			**De Defender slaat een Defender.**
+* Gevolg:		**De geslagen Defender gaat terug naar spawn.**
+
+
+
+
+nog uitleggen hoe je samen kan spelen bijvoorbeeld alleen in het echt of kan je ook online van verschillende internet
