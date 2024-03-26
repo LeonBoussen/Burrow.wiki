@@ -31,7 +31,8 @@ Julia
 * Styleguide, Assetlist
 
 Leon
-* een voorbeeld maken van in engine voor onze opdrachtgever
+* Een voorbeeld maken van in engine voor onze opdrachtgever
+* Werken aan hosten en joinen van sessies in game
 
 Timo
 * Afwezig
