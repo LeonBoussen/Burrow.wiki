@@ -19,3 +19,22 @@ Timo
 
 Damon
 * Documentatie Func Ontwerp
+
+### 26-03
+Nisa
+* Assetlijst, inspo
+
+Luca
+* Opdrachtgever mailen, design doc cleanen, character blockout
+
+Julia
+* Styleguide, Assetlist
+
+Leon
+* een voorbeeld maken van in engine voor onze opdrachtgever
+
+Timo
+* Afwezig
+
+Damon
+* Melee (schep)
