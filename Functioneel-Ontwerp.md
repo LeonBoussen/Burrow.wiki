@@ -29,7 +29,7 @@ nog uitleggen hoe je samen kan spelen bijvoorbeeld alleen in het echt of kan je 
 * Defender en de Hunter kunnen allebei lopen door de Burrow met WASD
 * De Hunter kan items oppakken met F vervolgens zie je linksboven op je beeldscherm dat je het item heb opgepakt en het verdwijnt ook in de wereld.
 * Bij het verzamelpunt kan de Hunter een item droppen die hij heb opgepakt en dat doet hij met G. 
-* De Defender kan de Hunter slaan met een schep, dit doet hij met door zijn linker muis knop te klikken. Je kan verder slaan door ingedrukt te houden of snel door te klikken, de snelheid van het slaan is wanneer de slaan animatie is voltooid.
+* De Defender kan de Hunter slaan met een schep, dit doet hij met door zijn linker muis knop te klikken. Je kan slaan door 1x op je muis te drukken en om verder te slaan hou je de muisknop in voor een aantal seconden, de snelheid van het slaan duurt even lang als de animatie zodat het zo seamless werkt.
 
 ## Items
 
