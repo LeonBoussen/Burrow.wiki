@@ -39,3 +39,22 @@ Timo
 
 Damon
 * Melee (schep)
+
+### 28-03
+Nisa
+* Alle assets in Google Sheets
+
+Luca
+* Rough game layout, 3D blockout, Level design, character sheets
+
+Julia
+* Concept Schetsen en Styleguide
+
+Leon
+* Character Select
+
+Timo
+* Pickup Systeem
+
+Damon
+* Documentatie en Timo Ondersteunen
