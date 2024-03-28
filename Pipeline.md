@@ -15,7 +15,7 @@ Wij hebben als team gekozen om in Unreal Engine te gaan werken omdat het een kra
 * **Developer**: Timo Zandbergen
 
 ### Artist
-* **Scrummaster**: Nisa Mese
+* **Notulist**: Nisa Mese
 * **Product Owner**: Luca Vermeulen
 * **Artlead**: Julia Immink
 
