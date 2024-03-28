@@ -53,6 +53,10 @@ Wij hebben besproken als team om elke ochtend om 09:15 een standup te houden in 
 ### Animations
 ### Versiebeheer
 ### Scripting 
+
+Wij hebben besloten als team te werken in blueprint system ( visual scripting ) van Unreal Engine. Omdat we in deze engine werken met deze manier van coderen zijn er wat problemen waar we tegen aan lopen. Voor deze problemen hebben wij samen wat oplossingen bedacht.
+
+Het moment dat als wij ons werk gaan merge op Github krijgen wij merge problemen wanneer we in dezelfde script werken/hebben gewerkt. Dit lossen we op door niet tegelijkertijd in dezelfde file te werken, dit voorkomen we door goeie communicatie te hebben tussen de developers en dus duidelijk aangeven waaraan we gaan werken.
 [_**Code Conventies**_](https://github.com/LeonBoussen/Burrow/wiki/Code-Conventions)
 
 
