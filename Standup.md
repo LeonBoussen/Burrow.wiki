@@ -58,3 +58,23 @@ Timo
 
 Damon
 * Documentatie en Timo Ondersteunen
+
+## 02-04 - 05-04
+### 25-03
+Nisa
+* Blockouts props
+
+Luca
+* Textures, Model sheets, level blockout
+
+Julia
+* concept schetsen kamer, Nederlands mondeling
+
+Leon
+* Optimizen character select
+
+Timo
+* ziek
+
+Damon
+* Documentatie, Nederlands mondeling
