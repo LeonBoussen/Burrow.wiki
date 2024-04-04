@@ -22,8 +22,7 @@ De Defender kan de Hunter stoppen door hem te slaan met een schep, op het moment
 
 ![](https://github.com/LeonBoussen/Burrow/blob/master/DocumentatieFiles/Functioneel%20Ontwerp/Flowchart.png)
 
-nog een foto van het design van de map 
-nog uitleggen hoe je samen kan spelen bijvoorbeeld alleen in het echt of kan je ook online van verschillende internet
+Hierboven zie je een flowchart van de bedoeling van onze characters in de game, dit hebben wij gemaakt zodat het voor ons als developers zelf ook duidelijker werd wat gemaakt moest worden per character.
 
 ## Core Gameplay
 * Defender en de Hunter kunnen allebei lopen door de Burrow met WASD
