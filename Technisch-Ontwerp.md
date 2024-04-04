@@ -6,7 +6,7 @@
 ## 3th Person Camera
 
 ## Melee
-Voor de melee hadden we een aantal opties waaronder: Sphere, Hit/Triggerbox of Line Trace. Wij hebben gekozen voor de Line Trace omdat hij de speler dan alleen rekening hoeft te houden. Ook werkt het consistenter dan een hit/triggerbox omdat je dan vaker kan missen en met een line is het wat acurater. (moet veel duidelijker en meer uitbreiden + Gifs en screenshots voor duidelijkheid)
+Voor de melee hadden we een aantal opties waaronder:Hit/Triggerbox of Line Trace. Wij hebben gekozen voor de Line Trace omdat er gewoon in 1 rechte lijn wordt gekeken en dan checkt of er een speler in zit. Je slaat door op je linker muisknop te drukken. Als er een speler in de lijn zit, wordt de speler verwijderd uit de wereld en wordt weer terug gezet bij hun startpunt. De lijn grote wordt bepaald door 2 ondzichtbare arrows die voor de camera van de speler staan, waarvan het begin en eindpunt wordt gebruikt voor de lengte. Ook werkt het consistenter dan een hit/triggerbox omdat de code uitgebreider is en omdat dat met een animatie werkt die de speler moet raken waardoor het soms lijkt dat je de speler wel raakt maar dat je dat eigelijk niet doet.
 
 ## Pickup
 Bij het pickup systeem hebben wij gekozen om een trigger box te gebruiken, deze triggerbox zit rondom het item wat je zou kunnen oppakken met de keybind **E**. Wij hebben dit gemaakt met een blueprint systeem waarbij als de blueprint in de scene sleept je de item op de lege static mesh kan invullen en hij altijd opgepakt kan worden maakt niet uit wat voor item.
