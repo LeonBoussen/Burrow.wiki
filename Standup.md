@@ -78,3 +78,22 @@ Timo
 
 Damon
 * Documentatie, Nederlands mondeling
+
+### 04-04
+Nisa
+* Blockouts props
+
+Luca
+* Presentatie voor morgen
+
+Julia
+* concept schetsen kamer, Nederlands mondeling
+
+Leon
+* Mergen en screencaptures game
+
+Timo
+* Documentatie
+
+Damon
+* Documentatie, Nederlands mondeling
