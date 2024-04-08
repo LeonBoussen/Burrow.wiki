@@ -97,3 +97,23 @@ Timo
 
 Damon
 * Documentatie, Nederlands mondeling
+
+## 08-04 - 12-04
+### 25-03
+Nisa
+* Blockout props
+
+Luca
+* NL examen
+
+Julia
+* ziek
+
+Leon
+* 
+
+Timo
+* 
+
+Damon
+* Documentatie Func Ontwerp
