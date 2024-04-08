@@ -99,7 +99,7 @@ Damon
 * Documentatie, Nederlands mondeling
 
 ## 08-04 - 12-04
-### 25-03
+### 08-04
 Nisa
 * Blockout props
 
@@ -110,10 +110,10 @@ Julia
 * ziek
 
 Leon
-* 
+* Werken aan Zoom in en out 
 
 Timo
-* 
+* Zoom in/out en camera lock
 
 Damon
-* Documentatie Func Ontwerp
+* Zoom in/out en camera lock
