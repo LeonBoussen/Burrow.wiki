@@ -104,16 +104,35 @@ Nisa
 * Blockout props
 
 Luca
-* NL examen
+* NL examen & ziek naar huis
 
 Julia
 * ziek
 
 Leon
-* Werken aan Zoom in en out 
+* Werken aan Zoom in en out & ziek naar huis
 
 Timo
 * Zoom in/out en camera lock
 
 Damon
 * Zoom in/out en camera lock
+
+### 09-04
+Nisa
+* Blockout props
+
+Luca
+* ENG examen
+
+Julia
+* ENG examen, blockouts props
+
+Leon
+* Werken aan Zoom in en out 
+
+Timo
+* Zoom in/out en camera lock tweaken
+
+Damon
+* Zoom in/out en camera lock tweaken
