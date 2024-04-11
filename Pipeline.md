@@ -48,6 +48,11 @@ Wij hebben besproken als team om elke ochtend om 09:15 een standup te houden in 
 
 ## Afspraken
 
+### Bespreken tijdens Productie
+Wij zijn tijdens de productie achter gekomen dat we soms niet helemaal begrijpen waar ieder mee bezig is. Wij hebben dus als team uiteindelijk besloten om dan wanneer er iets af is het te laten zien. Bij developers valt dit onder features, wanneer wij het werk samen merge hoe het er dan uitziet of bijvoorbeeld wanneer we art werk in de game zetten dat de artist kunnen zien wat wij ermee doen/hebben gedaan. 
+
+Bij de Artist laten ze ook tijdens onze productie vaker hun werk zien, denk bijvoorbeeld aan wanneer ze schetsen hebben gemaakt van iets in de game dat ze feedback vragen voordat ze het gaan 3d modellen. Ze laten ook hun werk zien wanneer ze het 3d model hebben gebouwd en vragen ons ook hiervoor feedback. Daarna word het uiteindelijk in ons Unreal project gegooid om te kijken hoe het er dan uitziet en wat er mee gedaan kan worden.
+
 ### Art
 ### Modeling
 ### Animations
