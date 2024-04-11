@@ -136,3 +136,22 @@ Timo
 
 Damon
 * Zoom in/out en camera lock tweaken
+
+### 11-04
+Nisa
+* Ziek
+
+Luca
+* Props
+
+Julia
+* Ziek
+
+Leon
+* PickUp en bezig met map
+
+Timo
+* Ziek ( documentatie vanuit huis schrijven )
+
+Damon
+* Ziek ( melee vanuit huis verder werken )
