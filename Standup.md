@@ -155,3 +155,23 @@ Timo
 
 Damon
 * Ziek ( melee vanuit huis verder werken )
+
+## 15-04 - 19-04
+### 08-04
+Nisa
+* Blockout props/concept schetsen & NL examen, thuis verder werken
+
+Luca
+* 
+
+Julia
+* Blockouts & concept schetsen
+
+Leon
+* Demo & Engels
+
+Timo
+* Demo & Engels
+
+Damon
+* Demo & Engels
