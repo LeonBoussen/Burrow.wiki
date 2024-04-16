@@ -175,3 +175,22 @@ Timo
 
 Damon
 * Demo & Engels
+
+### 15-04
+Nisa
+* Ziek
+
+Luca
+* Riggen
+
+Julia
+* Blockouts & concept schetsen
+
+Leon
+* Bug Fixen features
+
+Timo
+* Bug Fixen features
+
+Damon
+* Bug Fixen features
