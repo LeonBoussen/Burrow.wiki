@@ -176,7 +176,7 @@ Timo
 Damon
 * Demo & Engels
 
-### 15-04
+### 16-04
 Nisa
 * Ziek
 
@@ -194,3 +194,22 @@ Timo
 
 Damon
 * Bug Fixen features
+
+### 15-04
+Nisa
+* Ziek
+
+Luca
+* Textures toevoegen aan lowpoly characters
+
+Julia
+* Blockouts & UI bespreken
+
+Leon
+* Bug Fixen Hunter
+
+Timo
+* PickUp system fps character
+
+Damon
+* PickUp system Fps character
