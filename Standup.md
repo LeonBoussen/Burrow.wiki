@@ -200,6 +200,25 @@ Nisa
 * Ziek
 
 Luca
+* Playgrounds Eindhoven
+
+Julia
+* Playgrounds Eindhoven
+
+Leon
+* Bug Fixen Hunter
+
+Timo
+* PickUp system fps character
+
+Damon
+* PickUp system Fps character
+
+### 19-04
+Nisa
+* Ziek
+
+Luca
 * Textures toevoegen aan lowpoly characters
 
 Julia
@@ -213,3 +232,43 @@ Timo
 
 Damon
 * PickUp system Fps character
+
+## 22-04 - 26-04
+### 22-04
+Nisa
+* concepten
+
+Luca
+* textures
+
+Julia
+* Blockouts & concept schetsen
+
+Leon
+* First person drop, spawn location
+
+Timo
+* First person drop
+
+Damon
+* First person drop, spawn
+
+### 15-04
+Nisa
+* concepten
+
+Luca
+* textures, map
+
+Julia
+* Blockouts & concept schetsen
+
+Leon
+* Win lose condition
+
+Timo
+* Win lose condition
+
+Damon
+* Win lose condition
+
