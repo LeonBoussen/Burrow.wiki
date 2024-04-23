@@ -36,6 +36,8 @@ Hierboven zie je een flowchart van de bedoeling van onze characters in de game, 
 ### Start Scherm
 
 ### Team en Rol Selector
+* Wanneer er 4 spelers in een game zitten krijgt de server/host een scherm waar hij kan kiezen welke speler in welk team zit en welke rol ze krijgen (hunter of defender" wanneer voor elke speler gekozen is kan de server/host op start game klikken en worden de spelers geteleporteerd naar de juiste plek
+ 
 
 ### Pause scherm
 
