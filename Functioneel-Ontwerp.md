@@ -31,6 +31,7 @@ Hierboven zie je een flowchart van de bedoeling van onze characters in de game, 
 * De Defender kan de Hunter slaan met een schep, dit doet hij met door zijn linker muis knop te klikken. Je kan slaan door 1x op je muis te drukken en om verder te slaan hou je de muisknop in voor een aantal seconden, de snelheid van het slaan duurt even lang als de animatie zodat het zo seamless werkt.
 
 ## Items
+Wij hebben in totaal 6 verschillende items in onze game zitten die collected kunnen worden. Beide teams moeten 3 items collecten en inleveren bij het inlever punt en dat is hoe je wint.
 
 ## UI
 ### Start Scherm
