@@ -1,3 +1,5 @@
+Welkom op onze Github Wikki page over onze game Burrow!
+
 ## Hoofdstukken
 [_**Pipeline**_](https://github.com/LeonBoussen/Burrow/wiki/Pipeline)
 
