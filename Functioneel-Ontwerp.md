@@ -32,6 +32,7 @@ Hierboven zie je een flowchart van de bedoeling van onze characters in de game, 
 
 ## Items
 Wij hebben in totaal 6 verschillende items in onze game zitten die collected kunnen worden. Beide teams moeten 3 items collecten en inleveren. Het team die als eerste alle 3 de items bij het inlever punt heeft ingeleverd winnen het spel. De items die je moet verdedigen als team ligt aan je eigen kant van de map. Dit kan je duidelijk zien door het kleur thema van de map. De Defenders kunnen alleen hun eigen items oppakken om te verstoppen en de Hunters kunnen alleen de items oppakken van de tegenstanders. Als de Hunter een item van de tegenstander heeft opgepakt moet hij die inleveren bij zijn eigen inleverpunt aan de spawnside van je eigen team. Als je met een item in je hand wordt geslagen valt het item op de grond waar je voor het laatst was.
+Als er een item is opgepakt of ingeleverd is kan de defender dit zien linksboven in zijn scherm door middel van widgets. Daar staat ook welke items het team moet stelen.
 
 ## UI
 ### Start Scherm
