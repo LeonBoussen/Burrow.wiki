@@ -31,7 +31,7 @@ Hierboven zie je een flowchart van de bedoeling van onze characters in de game, 
 * De Defender kan de Hunter slaan met een schep, dit doet hij met door zijn linker muis knop te klikken. Je kan slaan door 1x op je muis te drukken, de snelheid van het slaan duurt even lang als de animatie zodat het zo seamless werkt.
 
 ## Items
-Wij hebben in totaal 6 verschillende items in onze game zitten die collected kunnen worden. Beide teams moeten 3 items collecten en inleveren. Het team die als eerste alle 3 de items bij het inlever punt heeft ingeleverd winnen het spel. De Defenders kunnen alleen hun eigen items oppakken om te verstoppen en de Hunters kunnen alleen de items oppakken van de tegenstanders. Als de Hunter een item van de tegenstander heeft opgepakt moet hij die inleveren bij zijn eigen inleverpunt aan de spawnside van je eigen team. Als je met een item in je hand wordt geslagen valt het item op de grond waar je voor het laatst was.
+Wij hebben in totaal 6 verschillende items in onze game zitten die collected kunnen worden. Beide teams moeten 3 items collecten en inleveren. Het team die als eerste alle 3 de items bij het inlever punt heeft ingeleverd winnen het spel. De items die je moet verdedigen als team ligt aan je eigen kant van de map. Dit kan je duidelijk zien door het kleur thema van de map. De Defenders kunnen alleen hun eigen items oppakken om te verstoppen en de Hunters kunnen alleen de items oppakken van de tegenstanders. Als de Hunter een item van de tegenstander heeft opgepakt moet hij die inleveren bij zijn eigen inleverpunt aan de spawnside van je eigen team. Als je met een item in je hand wordt geslagen valt het item op de grond waar je voor het laatst was.
 
 ## UI
 ### Start Scherm
