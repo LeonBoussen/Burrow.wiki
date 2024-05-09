@@ -32,6 +32,7 @@ Hierboven zie je een flowchart van de bedoeling van onze characters in de game, 
 
 ## Melee
 Als de Defender role heb je een schep waarmee je de tegenstanders kan slaan om ze weer terug te sturen naar hun startpunt. Om te slaan druk je op je linkermuisknop en je kan zien waar je slaat door middel van een crosshair in het midden van je scherm. Ook zit er een kleine delay op van 1 seconden zodat je niet slaan kan spammen. Als een tegenstander een item vast heeft en jij slaat hem met de schep wordt het item op de grond gegooit en de tegenstander wordt weer terug gezet naar hun startpunt. Slaan heeft ook een animatie om te laten zie dat je de actie uitvoerd.
+
 ![Visual Sheet Melee](https://raw.githubusercontent.com/LeonBoussen/Burrow/Documentatie_visualsheet/DocumentatieFiles/Functioneel%20Ontwerp/Visual%20sheet%20Melee.jpg) 
 
 ## Items
