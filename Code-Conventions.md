@@ -22,6 +22,8 @@ Hieronder zie je de details van de variabele, om hier te komen hoef je alleen op
 
 ![Bool_Variable ](https://github.com/LeonBoussen/Burrow/assets/70886377/f3c9625f-65ec-449f-a840-b0bb00612ea8)
 
+### Static Mesh Variabele
+
 
 
 
