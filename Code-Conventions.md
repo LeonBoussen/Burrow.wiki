@@ -1,2 +1,5 @@
 [_**Home**_](https://github.com/LeonBoussen/Burrow/wiki)
+
+De manier waarop wij commenten is dat wij 1 grote comment maken van wat de hele code is en in die algemene comment maken wij duidelijk wat de code doet zodat er geen verwarring komt tussen de developers
+
 ![Comments](https://github.com/LeonBoussen/Burrow/assets/70886377/004bd2b6-143f-4a1a-83bb-df833b1e4d71)
