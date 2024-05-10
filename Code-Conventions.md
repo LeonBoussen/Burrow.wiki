@@ -35,6 +35,14 @@ Als je dubbel klikt op de functie dan kom je in de functie. Deze functie kan je 
 
 ![Function](https://github.com/LeonBoussen/Burrow/assets/70886377/fac40be5-7e04-4714-a755-5339da293f07)
 
+## Replication
+
+![Server_Multicast_Replication](https://github.com/LeonBoussen/Burrow/assets/70886377/36170318-d50c-46d0-9f5a-09ebe5e8df06)
+
+![Client_RunOnServer_Replication](https://github.com/LeonBoussen/Burrow/assets/70886377/793da944-891e-4b2d-b878-81093ad18385)
+
+![Replication_ToCode](https://github.com/LeonBoussen/Burrow/assets/70886377/811a33b7-0ee2-46c4-8df3-fb2d4bc019a7)
+
 
 
 
