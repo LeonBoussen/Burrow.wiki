@@ -14,6 +14,6 @@ De manier waarop wij commenten is dat wij 1 grote comment maken van wat de hele 
 
 ### Variable
 
-Hieronder zie je hoe je in unreal een variable kan toevoegen 
+In Unreal heb je een components tab waarbij je verschillende dingen kan toevoegen. Hieronder zie je bij de pijl hoe je een variable aanmaakt. Als je die aanmaakt hoef je alleen een naam aan te geven.
 
 ![Overlay Variable](https://github.com/LeonBoussen/Burrow/assets/70886377/584934a5-0be9-47f7-a3a0-7f1d8fac3203)
