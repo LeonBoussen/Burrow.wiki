@@ -1,5 +1,8 @@
 [_**Home**_](https://github.com/LeonBoussen/Burrow/wiki)
-# 
+
+
+***
+
 
 ### Comments
 De manier waarop wij commenten is dat wij 1 grote comment maken van wat de hele code is en in die algemene comment maken wij duidelijk wat de code doet zodat er geen verwarring komt tussen de developers
