@@ -18,8 +18,10 @@ In Unreal heb je een **Components** tab waarbij je verschillende dingen kan toev
 
 ![Overlay Variable](https://github.com/LeonBoussen/Burrow/assets/70886377/584934a5-0be9-47f7-a3a0-7f1d8fac3203)
 
-Hieronder zie je de details van de variabele, om hier te komen hoef je alleen op de variabele te klikken in het **Components** tabje. Je kan bij de **Variabele Type** aanpassen wat voor type variabele je wil. Bij de Default Value kan je aangeven of het `True` of `False` is. Natuurlijk is dit een bool maar bij een `Int` zou je hier een waarde kunnen meegeven.
+Hieronder zie je de details van de variabele, om hier te komen hoef je alleen op de variabele te klikken in het **Components** tabje. Je kan bij de **Variabele Type** aanpassen wat voor type variabele je wil. Bij de Default Value kan je aangeven of het `True` of `False` is. Natuurlijk is dit een `Bool` maar bij een `Int` zou je hier een waarde kunnen meegeven.
 
 ![Bool_Variable ](https://github.com/LeonBoussen/Burrow/assets/70886377/f3c9625f-65ec-449f-a840-b0bb00612ea8)
+
+
 
 
