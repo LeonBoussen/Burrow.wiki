@@ -31,8 +31,9 @@ Hieronder zie je bij de pijl hoe je een functie kan aanmaken. Ook dit maak je aa
 
 ![Overlay](https://github.com/LeonBoussen/Burrow/assets/70886377/e45bdf4e-6b45-4cbf-a402-7a469177dd97)
 
-Als je dubbel klikt op de functie dan kom je in de functie. Deze functie kan je dan vervolgens gebruiken waar je wil. Meestal werk je in Unreal met een functie zodat de code er netter uitziet
+Als je dubbel klikt op de functie dan kom je in de functie. Deze functie kan je dan vervolgens gebruiken waar je wil. Meestal werk je in Unreal met een functie zodat de code er netter uitziet want in Unreal kan het moment dat je veel code gebruikt het nog weleens onduidelijk eruit zien.
 
+![Function](https://github.com/LeonBoussen/Burrow/assets/70886377/fac40be5-7e04-4714-a755-5339da293f07)
 
 
 
