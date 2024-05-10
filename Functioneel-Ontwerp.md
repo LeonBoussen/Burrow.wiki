@@ -45,7 +45,7 @@ Als er een item is opgepakt of ingeleverd is kan de defender dit zien linksboven
 ### Start Scherm
 
 ### Team en Rol Selector
-* Wanneer er 4 spelers in een game zitten krijgt de server/host een scherm waar hij kan kiezen welke speler in welk team zit en welke rol ze krijgen (hunter of defender" wanneer voor elke speler gekozen is kan de server/host op start game klikken en worden de spelers geteleporteerd naar de juiste plek
+* Wanneer er 4 spelers in een game zitten krijgt de server/host een scherm waar hij kan kiezen welke speler in welk team zit en welke rol ze krijgen. Dit bespreek je dan samen zodat je kan kiezen wie bij wie hoort en welke character je speelt. De 2 keuzes vallen onder **hunter** of **defender**. De hunter is hierbij dus degene die de spullen moet stelen waarbij de defender dus de items moet beschermen. Het moment dat alle 4 de spelers zijn aangegeven bij hun team dan kan de host op start klikken en dan spawn je in de map op de aangegeven spawn positie en begint de game.
  
 
 ### Pause scherm
