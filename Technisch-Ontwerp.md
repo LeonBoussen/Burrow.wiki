@@ -17,8 +17,14 @@ Ook wanneer een client outdated is en een updated host probeerd to joinen dan za
 Wanneer je een sessie joined krijg je een widget te zien met een speler count. wanneer er 4 mensen in de lobby zitten zal de server voor elke speler een team en een character / rol selecteren 
 
 
-## 3th Person Camera
-Camera Lock View pitch en view yaw uitleggen
+## 3th Person Camera 
+
+### Camera Lock
+Onze 3th Person **Camera Lock** werkt met `View Pitch Min/Max` en `View Yaw Min/Max`. Onze Code staat gelinked aan de zoom in en zoom out code waarbij wij ook een maximum hebben aangegeven voor hoe ver je kan inzoomen en uitzoomen. Met `View Pitch` en `View Yaw` kunnen wij een minimum en maximum **Rotation** aangeven tot hoe ver de camera kan roteren. Wij hebben dit gedaan zodat je niet door de hele map kan rondraaien en je dan je **Character** kwijt bent.
+
+### Camera Zoom 
+
+Wij hebben met de camera lock een manier gevonden waarbij we 3 aangeven coördinaten mee geven het moment dat je uitzoomt. Je heb de standaard verte van de camera en dan daarna elke keer dat je Mouse Wheel Up doet dan zoom je per coördinaat uit op de aangegeven waarde. Je kan ook opnieuw weer inzoomen door Mouse Wheel Down te doen en dan word je weer met dezelfde waarde die aangegeven zijn ingezoomd. Wij hebben deze Mechanic toegevoegd omdat de 3th Person dan de hele map kan zien en de FirstPerson hiermee kan helpen.  
 
 ## Melee
 Voor de melee hadden we een aantal opties waaronder: Hit/Triggerbox of Line Trace. Wij hebben gekozen voor de Line Trace omdat er gewoon in 1 rechte lijn wordt gekeken en dan checkt of er een speler in zit. Je slaat door op je linker muisknop te drukken. Als er een speler in de lijn zit, wordt de speler verwijderd uit de wereld en wordt weer terug gezet bij hun startpunt. De lijn grote wordt bepaald door 2 ontzichtbare arrows die voor de camera van de speler staan, waarvan het begin en eindpunt wordt gebruikt voor de lengte. Ook werkt het consistenter dan een hit/triggerbox omdat de code uitgebreider is en omdat dat met een animatie werkt die de speler moet raken waardoor het soms lijkt dat je de speler wel raakt maar dat je dat eigelijk niet doet.
