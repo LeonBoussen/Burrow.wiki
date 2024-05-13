@@ -49,7 +49,8 @@ Als je dubbel klikt op de functie dan kom je in de functie. Deze functie kan je 
 
 ![Schermafbeelding 2024-05-13 092852](https://github.com/LeonBoussen/Burrow/assets/70886377/d91dff42-d151-46be-8c1b-6c45a4d75197)
 
-Wij maken hieronder Custom Event aan die gelinked staat vanuit BPI Items, in die BPI Items maken wij een functie die linked staat aan de PickUp. En met deze event zorgen we voor dat elk moment dat de PickUp word gebruikt deze Custom Event afgaat en dan vervolgens deze code hieronder word afgespeeld 
+Wij maken hieronder Custom Event aan die gelinked staat vanuit BPI Items, in die BPI Items maken wij een functie die linked staat aan de PickUp. En met deze event zorgen we voor dat elk moment dat de PickUp word gebruikt deze Custom Event afgaat en dan vervolgens deze code hieronder word afgespeeld.
+
 ![Schermafbeelding 2024-05-13 093813](https://github.com/LeonBoussen/Burrow/assets/70886377/f2d4766e-f376-4b53-bde5-475030ae09f8)
 
 
