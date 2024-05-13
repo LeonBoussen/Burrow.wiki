@@ -2,6 +2,20 @@
 ## Team Selector
 
 ## Lan Server
+Wanneer een speler een client start kom je in het start scherm, hier kan de speler kiezen of hij een game wilt hosten of joinen.
+Host: 
+Wanneer de speler op host klikt maakt hij een LAN (Local Access Network) session met de standaard Unreal engine Online Subsystem aan op port 7777.
+Hierbij word mee gegeven dat elke sessie een maximaal van 4 spelers mag hebben.
+De client word nu een host en laat de gamemap in in de load node word ?listen gebruikt om aan te geven dat deze de clients die verbonden met de host ook de in gamemap gedropt worden inplaats van dat ze in de mainmenu blijven zitten of een eigen instance aanmaken van gamemap
+wanneer je in gamemap zit zal je een widget zien waar een player count op staat. wanneer er 4 spelers in de lobby zitten zal dit scherm weg gaan en krijg je een character seletion screen
+
+client:
+Wanneer je op join klikt word de find sessions node aangeroepen, omdat we de standaard settings van Online Subsystem gebruiken hoeven we hier ook niks aan te passen en gewoon de standaard settings gebruiken. Hier zoekt hij naar alle sessies die gehosten worden op het zelfde LAN en met port 7777.
+Als er geen sessies gevonden zijn zal de speler een error melding krijgen links in het scherm "Failed to find session"
+Wanneer alle sessies gevonden zijn loopt hij door de sessies om de eerst mogelijke sessie te joinen, een sessie is joinbaar wanneer er minder dan 4 mensen verbonden zijn met die sessie, als de sessie 4 spelers heeft word hij geskipt en checked hij voor de volgende. Wanneer er geen sessies zijn om te joinen of alle gehosten sessies zitten vol kan de client niet joinen. Als de speler niet kan joinen zal hij links boven in het scherm te zien krijgen failed to join.
+Ook wanneer een client outdated is en een updated host probeerd to joinen dan zal hij de sessie niet kunnen joinen.
+Wanneer je een sessie joined krijg je een widget te zien met een speler count. wanneer er 4 mensen in de lobby zitten zal de server voor elke speler een team en een character / rol selecteren 
+
 
 ## 3th Person Camera
 Camera Lock View pitch en view yaw uitleggen
