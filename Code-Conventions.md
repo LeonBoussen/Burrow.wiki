@@ -45,7 +45,9 @@ Als je dubbel klikt op de functie dan kom je in de functie. Deze functie kan je 
 
 ## Custom Events
 
+`Event Tick` is een Custom Event van Unreal zelf die zich afspeelt elke frame per seconde in de game. Wij gebruiken `Event Tick` minimaal omdat wanneer je het te vaak gebruikt het performance based slechter wordt. In c# zie je dit als Update functie.
 
+![Schermafbeelding 2024-05-13 092852](https://github.com/LeonBoussen/Burrow/assets/70886377/d91dff42-d151-46be-8c1b-6c45a4d75197)
 
 
 
