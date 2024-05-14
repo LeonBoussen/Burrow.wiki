@@ -51,7 +51,7 @@ Hierbij word mee gegeven dat elke sessie een maximaal van 4 spelers mag hebben.
 De client word nu een host en laat de gamemap in in de load node word `?listen` gebruikt om aan te geven dat deze de clients die verbonden met de host ook de in gamemap gedropt worden inplaats van dat ze in de mainmenu blijven zitten of een eigen instance aanmaken van gamemap.
 Wanneer je in gamemap zit zal je een widget zien waar een player count op staat. Wanneer er 4 spelers in de lobby zitten zal dit scherm weg gaan en krijg je een character seletion screen.
 
-Client:
+**Client:**
 
 Wanneer je op join klikt word de find sessions node aangeroepen, omdat we de standaard settings van Online Subsystem gebruiken hoeven we hier ook niks aan te passen en gewoon de standaard settings gebruiken. Hier zoekt hij naar alle sessies die gehost wordt op het zelfde LAN en met port 7777.
 Als er geen sessies gevonden zijn zal de speler een error melding krijgen links in het scherm "Failed to find session"
