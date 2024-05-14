@@ -41,7 +41,6 @@ Als er een item is opgepakt of ingeleverd is kan de defender dit zien linksboven
 
 ![Visual Sheet Pickup/Drop](https://raw.githubusercontent.com/LeonBoussen/Burrow/Documentatie_visualsheet/DocumentatieFiles/Functioneel%20Ontwerp/Visualsheetpickupdrop.jpg)
 
-## Lan Server
 
 ## Lan Server
 Wanneer een speler een client start kom je in het start scherm, hier kan de speler kiezen of hij een game wilt hosten of joinen.
