@@ -59,6 +59,14 @@ Wanneer alle sessies gevonden zijn loopt hij door de sessies om de eerst mogelij
 Ook wanneer een client outdated is en een updated host probeerd to joinen dan zal hij de sessie niet kunnen joinen.
 Wanneer je een sessie joined krijg je een widget te zien met een speler count. wanneer er 4 mensen in de lobby zitten zal de server voor elke speler een team en een character / rol selecteren 
 
+### Players joining:
+
+![PlayerJoined](https://raw.githubusercontent.com/LeonBoussen/Burrow/Documentatie_visualsheet/DocumentatieFiles/Functioneel%20Ontwerp/PlayersJoined.jpg)
+
+### Players Joined:
+
+![PlayersJoined](https://raw.githubusercontent.com/LeonBoussen/Burrow/Documentatie_visualsheet/DocumentatieFiles/Functioneel%20Ontwerp/SelectionScreen.jpg)
+
 ## UI
 ### Start Scherm
 
