@@ -1,7 +1,9 @@
 [_**Home**_](https://github.com/LeonBoussen/Burrow/wiki)
-## Team Selector
-
 ## 3th Person Camera 
+
+## Character/Team Selection
+
+Wij hebben een **Widget** gemaakt waarbij een start scherm komt te zien wanneer alle 4 de players zijn gejoined en die start scherm krijg je te zien op de Host. Achter deze **Widget** zit een code waarbij we een `OnClickEvent` hebben gemaakt voor elke **Button**. Wanneer 1 van deze **Buttons** word geclicked speelt hij de event af en zet hij de Character die gekozen is bij de behorende Player. Wij checken nadat een Player is gekozen welke dat is en zorgen ervoor met `SetEnabled` dat hij die gekozen Character uitzet voor de rest. Voor de rest checken wij nog dat de ThirdPerson de Hunter is en de FirstPerson de Defender is.
 
 ### Camera Lock
 Onze 3th Person **Camera Lock** werkt met `View Pitch Min/Max` en `View Yaw Min/Max`. Onze Code staat gelinked aan de zoom in en zoom out code waarbij wij ook een maximum hebben aangegeven voor hoe ver je kan inzoomen en uitzoomen. Met `View Pitch` en `View Yaw` kunnen wij een minimum en maximum **Rotation** aangeven tot hoe ver de camera kan roteren. Wij hebben dit gedaan zodat je niet door de hele map kan rondraaien en je dan je **Character** kwijt bent.
