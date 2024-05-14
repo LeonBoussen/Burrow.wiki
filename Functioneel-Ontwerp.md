@@ -44,7 +44,8 @@ Als er een item is opgepakt of ingeleverd is kan de defender dit zien linksboven
 
 ## Lan Server
 Wanneer een speler een client start kom je in het start scherm, hier kan de speler kiezen of hij een game wilt hosten of joinen.
-Host: 
+
+**Host:**
 
 Wanneer de speler op host klikt maakt hij een LAN (Local Access Network) session met de standaard Unreal engine Online Subsystem aan op port 7777.
 Hierbij word mee gegeven dat elke sessie een maximaal van 4 spelers mag hebben.
