@@ -49,7 +49,7 @@ Wanneer een speler een client start kom je in het start scherm, hier kan de spel
 
 Wanneer de speler op host klikt maakt hij een LAN (Local Access Network) session met de standaard Unreal engine Online Subsystem aan op port 7777.
 Hierbij word mee gegeven dat elke sessie een maximaal van 4 spelers mag hebben.
-De client word nu een host en laat de gamemap in in de load node word `?listen` gebruikt om aan te geven dat deze de clients die verbonden met de host ook de in gamemap gedropt worden inplaats van dat ze in de mainmenu blijven zitten of een eigen instance aanmaken van gamemap.
+De client word nu een host en laat de gamemap in in de "load level" node word `?listen` gebruikt om aan te geven dat deze de clients die verbonden met de host ook de in gamemap gedropt worden inplaats van dat ze in de mainmenu blijven zitten of een eigen instance aanmaken van gamemap.
 Wanneer je in gamemap zit zal je een widget zien waar een player count op staat. Wanneer er 4 spelers in de lobby zitten zal dit scherm weg gaan en krijg je een character seletion screen.
 
 **Client:**
