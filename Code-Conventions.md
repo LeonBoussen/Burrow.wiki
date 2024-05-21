@@ -60,7 +60,7 @@ Wij maken hieronder Custom Event aan die gelinked staat vanuit BPI Items, in die
 ![Schermafbeelding 2024-05-13 093813](https://github.com/LeonBoussen/Burrow/assets/70886377/f2d4766e-f376-4b53-bde5-475030ae09f8)
 
 ## Branch
-Een `branch` is hetzelfde als een `IF Statement`. Je kan een condition meegeven dat een `bool` is en wanneer deze condition `true` of `false` is gaat de code verder met hoe het werkt. 
+Een `branch` is hetzelfde als een `IF Statement`. Je kan een condition meegeven dat een `bool` is en wanneer deze Condition `true` of `false` is gaat de code verder met hoe het werkt. Wat je hieronder ziet is dus wanneer boolean Hunter op `true` staat maakt hij de Controls widget voor de Hunter, moment dat hij `false` is dan denkt hij dat je dus de Defender bent en open je de widget van de Defender
 
 ![image1](https://github.com/LeonBoussen/Burrow/assets/70886377/857462ba-e8c0-443f-9991-0d04ba556575)
 
