@@ -1,6 +1,6 @@
 [_**Home**_](https://github.com/LeonBoussen/Burrow/wiki)
 
-
+Overal Even nog schrijven hoe je het aanmaakt in de code
 ***
 
 
