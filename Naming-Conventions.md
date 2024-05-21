@@ -10,6 +10,7 @@
 | AnimationBlueprint | ABP_ |
 | Particles | P_ |
 
+
 |Materials| Prefix|
 |---------------|-----------|
 | Materials | M_ |
@@ -17,15 +18,18 @@
 | Textures | T_ |
 | Texture Cube | HDRI |
 
+
 |UI| Prefix|
 |---------------|-----------|
 | Widgets | W_ |
+
 
 |Models| Prefix|
 |---------------|-----------|
 | SkeletonMesh | SK_ |
 | StaticMesh | SM_ |
 | Shape | Shape_ |
+
 
 |Animations| Prefix|
 |---------------|-----------|
@@ -35,15 +39,18 @@
 | Inverse Kinematics Rig | IK_ |
 | Retargeter | RTG_ |
 
+
 |CharacterInput| Prefix|
 |---------------|-----------|
 | ActionInput | AI_ |
 | Input Mapping Context | IMC_ |
 
+
 |Sound| Prefix|
 |---------------|-----------|
 | Sounds | S_ |
 | Sound Queue | SQ_ |
+
 
 > |       Character        | Encoded string |
 > |------|---------|
