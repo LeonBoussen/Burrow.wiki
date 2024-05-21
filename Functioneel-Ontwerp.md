@@ -75,7 +75,8 @@ Wanneer je een sessie joined krijg je een widget te zien met een speler count. w
 Wanneer er 4 spelers in een game zitten krijgt de server/host een scherm waar hij kan kiezen welke speler in welk team zit en welke rol ze krijgen. Dit bespreek je dan samen zodat je kan kiezen wie bij wie hoort en welke character je speelt. De 2 keuzes vallen onder **hunter** of **defender**. De hunter is hierbij dus degene die de spullen moet stelen waarbij de defender dus de items moet beschermen. Het moment dat alle 4 de spelers zijn aangegeven bij hun team dan kan de host op start klikken en dan spawn je in de map op de aangegeven spawn positie en begint de game.
  
 
-### Pause scherm
+### Pause Menu
+Als je op de knop ESC drukt op je toetsenbord open je het pauze menu. In het pauze menu staan er 3 knoppen. De Resume knop, De Controls knop en de Quit knop. Als je op de Resume knop drukt sluit het Pauze Menu en dan kan je weer verder spelen. Als je op de Controls knop drukt, open je een ander menu met de controls voor jou rol/character die je speelt. En als je op de Quit knop drukt sluit het spel af.
 
 ### Game Over Scherm
 
