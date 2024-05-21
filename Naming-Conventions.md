@@ -4,24 +4,47 @@
 
 You can specify page titles which contain one or more of these special characters `: < > * ? | -`. For example, you can name a Markdown file as "FAQ?" or "Set-up guide". The characters have the following URI encoded strings:
 
-|Asset Type| Prefix|
+|Scripts| Prefix|
 |---------------|-----------|
 | Blueprints     | BP_ |
-| Widgets    | W_ |
+| Blueprint Interface | BPI_ |
+| AnimationBlueprint | ABP_ |
+| Particles | P_ |
+
+|Materials| Prefix|
+|---------------|-----------|
 | Materials | M_ |
 | MaterialsInstance | MI_ |
 | Textures | T_ |
-| ActionInput | AI_ |
-| AnimationBlueprint | ABP_ |
+| Texture Cube | HDRI |
+
+|UI| Prefix|
+|---------------|-----------|
+| Widgets | W_ |
+
+|Models| Prefix|
+|---------------|-----------|
 | SkeletonMesh | SK_ |
 | StaticMesh | SM_ |
+| Shape | Shape_ |
+
+|Animations| Prefix|
+|---------------|-----------|
+| BlendSpace | BS_MF_ |
+| AnimationSequence | MF_ |
 | ControlRig | CR_ |
 | Inverse Kinematics Rig | IK_ |
 | Retargeter | RTG_ |
-| BlendSpace | BS_MF |
-| AnimationSequence | MF_ |
-| Blueprint Interface | BPI_ |
 
+|CharacterInput| Prefix|
+|---------------|-----------|
+| ActionInput | AI_ |
+| Input Mapping Context | IMC_ |
+
+|Sound| Prefix|
+|---------------|-----------|
+| Sounds | S_ |
+| Sound Queue | SQ_ |
 
 > |       Character        | Encoded string |
 > |------|---------|
