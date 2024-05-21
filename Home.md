@@ -15,5 +15,3 @@ Welkom op onze Github Wiki page over onze game Burrow!
 
 ## Links
 [**Trello**](https://trello.com/b/DrhQJuW6/paladin-studios-examen)
-
-[**Notion**](https://www.notion.so/Burrow-ef9f11fa07eb4316be1916847c3b9586)
