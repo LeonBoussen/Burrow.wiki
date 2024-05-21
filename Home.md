@@ -9,6 +9,8 @@ Welkom op onze Github Wiki page over onze game Burrow!
 
 [_**Technish Ontwerp**_](https://github.com/LeonBoussen/Burrow/wiki/Technisch-Ontwerp)
 
+[**_Versiebeheer_**](https://github.com/LeonBoussen/Burrow/wiki/Versiebeheer)
+
 [_**Standup**_](https://github.com/LeonBoussen/Burrow/wiki/Standup)
 
 ## Links
