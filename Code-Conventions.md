@@ -1,6 +1,6 @@
 [_**Home**_](https://github.com/LeonBoussen/Burrow/wiki)
 
-Overal Even nog schrijven hoe je het aanmaakt in de code
+
 ***
 
 
@@ -14,9 +14,9 @@ De manier waarop wij commenten is dat wij 1 grote comment maken van wat de hele 
 
 ## Variabele
 
-In Unreal heb je een **Components** tab waarbij je verschillende dingen kan toevoegen. Hieronder zie je bij de pijl hoe je een variabele aanmaakt. Als je die aanmaakt hoef je alleen een naam aan te geven.
+In Unreal heb je een **Components** tab waarbij je verschillende dingen kan toevoegen. Hieronder zie je bij de pijl hoe je een variabele aanmaakt. Als je die aanmaakt hoef je alleen een naam aan te geven. 
 
-![Overlay Variable](https://github.com/LeonBoussen/Burrow/assets/70886377/584934a5-0be9-47f7-a3a0-7f1d8fac3203)
+![Overlay Varbiale](https://github.com/LeonBoussen/Burrow/assets/70886377/f4e03e29-c533-4541-b68a-8bf1e1a1cf8c)
 
 Hieronder zie je de details van de variabele, om hier te komen hoef je alleen op de variabele te klikken in het **Components** tabje. Je kan bij de **Variabele Type** aanpassen wat voor type variabele je wil. Bij de Default Value kan je aangeven of het `True` of `False` is. Natuurlijk is dit een `Bool` maar bij een `Int` zou je hier een waarde kunnen meegeven.
 
