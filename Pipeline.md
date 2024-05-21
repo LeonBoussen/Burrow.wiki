@@ -61,6 +61,7 @@ Bij de Artist laten ze ook tijdens onze productie vaker hun werk zien, denk bijv
 Wij hebben besloten als team te werken in blueprint system ( visual scripting ) van Unreal Engine. Wij werken met het blueprint system omdat wij hier meer ervaring in hebben en het is voor ons ook daardoor makkelijker is om in te werken. Omdat we met deze manier van coderen werken is er een probleem waar we tegen aan lopen. Voor dit probleem hebben wij samen een oplossing bedacht om dit te voorkomen.
 
 Het moment dat als wij ons werk gaan mergen op Github krijgen wij merge problemen wanneer we in dezelfde script werken/hebben gewerkt. Dit lossen we op door niet tegelijkertijd in dezelfde file te werken, dit voorkomen we door goeie communicatie te hebben tussen de developers en dus duidelijk aangeven waaraan we gaan werken.
+[_**Code Conventies**_](https://github.com/LeonBoussen/Burrow/wiki/Code-Conventions)
 
 # Problemen
 Tijdens het maken van onze game zijn wij tegen een aantal problemen aangelopen.
@@ -75,7 +76,7 @@ Aan het begin van het project bij het maken van multiplayer met 2 verschillende 
 ### Animatie Melee
 Bij het implementeren van animaties voor de melee feature werkten de animatie replication niet op de clients. Ook wilt de first person player niet terug gaan naar de default animatie sequence na het afspelen van de melee animatie. Dat hebben wij niet kunnen vinden waar het probleem zit dus wij hebben een een andere optie gebruikt waardoor na het afspelen van de melee animatie gaat hij naar een wandel animatie op loop waardoor het lijkt alsof je een beetje loopt. Deze animatie kan alleen gezien worden door de first person player omdat de replication niet werkt. Andere spelers kunnen ook de melee animatie niet zien en alleen de ren en idle animatie.
 
-[_**Code Conventies**_](https://github.com/LeonBoussen/Burrow/wiki/Code-Conventions)
+
 
 
 
