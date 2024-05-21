@@ -59,4 +59,7 @@ Wij maken hieronder Custom Event aan die gelinked staat vanuit BPI Items, in die
 
 ![Schermafbeelding 2024-05-13 093813](https://github.com/LeonBoussen/Burrow/assets/70886377/f2d4766e-f376-4b53-bde5-475030ae09f8)
 
+## Branch
+Een `branch` is hetzelfde als een `IF Statement`. Je kan een condition meegeven dat een `bool` is en wanneer deze condition `true` of `false` is gaat de code verder met hoe het werkt. 
+
 
