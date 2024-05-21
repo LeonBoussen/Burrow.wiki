@@ -56,7 +56,6 @@ Bij de Artist laten ze ook tijdens onze productie vaker hun werk zien, denk bijv
 ### Art
 ### Modeling
 ### Animations
-### Versiebeheer
 ### Scripting 
 
 Wij hebben besloten als team te werken in blueprint system ( visual scripting ) van Unreal Engine. Wij werken met het blueprint system omdat wij hier meer ervaring in hebben en het is voor ons ook daardoor makkelijker is om in te werken. Omdat we met deze manier van coderen werken is er een probleem waar we tegen aan lopen. Voor dit probleem hebben wij samen een oplossing bedacht om dit te voorkomen.
