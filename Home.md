@@ -11,6 +11,8 @@ Welkom op onze Github Wiki page over onze game Burrow!
 
 [**_Versiebeheer_**](https://github.com/LeonBoussen/Burrow/wiki/Versiebeheer)
 
+[_**Naming Conventions**_](https://github.com/LeonBoussen/Burrow/wiki/Naming-Conventions)
+
 [_**Standup**_](https://github.com/LeonBoussen/Burrow/wiki/Standup)
 
 ## Links
