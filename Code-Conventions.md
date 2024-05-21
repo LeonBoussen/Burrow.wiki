@@ -20,7 +20,7 @@ In Unreal heb je een **Components** tab waarbij je verschillende dingen kan toev
 
 Hieronder zie je de details van de variabele, om hier te komen hoef je alleen op de variabele te klikken in het **Components** tabje. Je kan bij de **Variabele Type** aanpassen wat voor type variabele je wil. Bij de Default Value kan je aangeven of het `True` of `False` is. Natuurlijk is dit een `Bool` maar bij een `Int` zou je hier een waarde kunnen meegeven.
 
-![Bool_Variable ](https://github.com/LeonBoussen/Burrow/assets/70886377/f3c9625f-65ec-449f-a840-b0bb00612ea8)
+![Bool Variable](https://github.com/LeonBoussen/Burrow/assets/70886377/897f13a5-238c-4ced-817c-6d66c3e65510)
 
 
 ***
