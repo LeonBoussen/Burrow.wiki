@@ -63,6 +63,19 @@ Wij hebben besloten als team te werken in blueprint system ( visual scripting ) 
 
 Het moment dat als wij ons werk gaan mergen op Github krijgen wij merge problemen wanneer we in dezelfde script werken/hebben gewerkt. Dit lossen we op door niet tegelijkertijd in dezelfde file te werken, dit voorkomen we door goeie communicatie te hebben tussen de developers en dus duidelijk aangeven waaraan we gaan werken.
 
+# Problemen
+Tijdens het maken van onze game zijn wij tegen een aantal problemen aangelopen.
+
+### Hunter host
+Aan het begin van het project bij het maken van multiplayer met 2 verschillende rollen kwamen wij er achter dat de host van de game niet de Hunter role (third Person) kon spelen omdat hij dan niet kon bewegen. Als host kon je wel als Defender role (First Person) spelen. Maar alle clients konden wel als beide rollen spelen. Wij hebben dit in de laatste week opgelost. Dit is gelukt door de third person movement toe te voegen aan de first person `IMC default`. De `IMC default` is de movement code van unreal engine zelf. Door dit aan te passen kan je als host beide rollen weer spelen.
+
+### Replication Items
+
+### Replication 
+
+### Animatie Melee
+Bij het implementeren van animaties voor de melee feature werkten de animatie replication niet op de clients. Ook wilt de first person player niet terug gaan naar de default animatie sequence na het afspelen van de melee animatie. Dat hebben wij niet kunnen vinden waar het probleem zit dus wij hebben een een andere optie gebruikt waardoor na het afspelen van de melee animatie gaat hij naar een wandel animatie op loop waardoor het lijkt alsof je een beetje loopt. Deze animatie kan alleen gezien worden door de first person player omdat de replication niet werkt. Andere spelers kunnen ook de melee animatie niet zien en alleen de ren en idle animatie.
+
 [_**Code Conventies**_](https://github.com/LeonBoussen/Burrow/wiki/Code-Conventions)
 
 
