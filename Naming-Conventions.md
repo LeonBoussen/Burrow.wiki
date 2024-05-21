@@ -1,3 +1,3 @@
-[Home](https://github.com/LeonBoussen/Burrow/wiki)
+[_**Home**_](https://github.com/LeonBoussen/Burrow/wiki)
 
 ## Naming Conventions
