@@ -2,8 +2,8 @@
 
 # Versiebeheer
 
-| Name                   | Prefix   | Action (A) | High context (HC) | Low context (LC) |
-| ---------------------- | -------- | ---------- | ----------------- | ---------------- |
+| Name                   | Prefix   | Action (A) | 
+| ---------------------- | -------- | ---------- | 
 
 |Scripts|         Prefix| 
 |---------------|-----------|
