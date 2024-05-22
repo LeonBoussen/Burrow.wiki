@@ -3,6 +3,23 @@
 Hieronder in de Trello kan je onze Sprint Retrospective/ Notulen SprintReview/ 
 [**_Trello_**](https://trello.com/b/DrhQJuW6/paladin-studios-examen)
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+  | Persoon | Week: 18-03 - 22-03 |   |  
+-- | -- | -- | -- | --
+Maandag | Dinsdag | Woensdag | Donderdag | Vrijdag |   |  
+  | Nisa | Documenten doorgaan | Art onderzoek | Vrij | Concepten | Concepten & brainstormen |  
+Luca | Documenten doorgaan | Art onderzoek | Vrij | Concepten | Concepten & brainstormen |  
+Julia | Documenten doorgaan | Art onderzoek | Vrij | Concepten | Concepten & brainstormen |  
+  | Leon | Git opzetten | Git opzetten | Vrij | Concepten | Concepten & brainstormen |  
+Timo | Git opzetten | Git opzetten | Vrij | Concepten | Concepten & brainstormen |  
+Damon | Trello opzetten | Git opzetten | Vrij | Concepten | Concepten & brainstormen |  
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## 25-03 - 30-03
 ### 25-03
 Nisa
