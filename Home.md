@@ -13,6 +13,8 @@ Welkom op onze Github Wiki page over onze game Burrow!
 
 [_**Naming Conventions**_](https://github.com/LeonBoussen/Burrow/wiki/Naming-Conventions)
 
+[_**UserTest**_](https://github.com/LeonBoussen/Burrow/wiki/UserTesting)
+
 [_**Standup**_](https://github.com/LeonBoussen/Burrow/wiki/Standup)
 
 ## Links
