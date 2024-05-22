@@ -56,11 +56,12 @@ Bij de Artist laten ze ook tijdens onze productie vaker hun werk zien, denk bijv
 ### Art
 ### Modeling
 ### Animations
+
 ### Scripting 
 
 Wij hebben besloten als team te werken in blueprint system ( visual scripting ) van Unreal Engine. Wij werken met het blueprint system omdat wij hier meer ervaring in hebben en het is voor ons ook daardoor makkelijker is om in te werken. Omdat we met deze manier van coderen werken is er een probleem waar we tegen aan lopen. Voor dit probleem hebben wij samen een oplossing bedacht om dit te voorkomen.
 
-Het moment dat als wij ons werk gaan mergen op Github krijgen wij merge problemen wanneer we in dezelfde script werken/hebben gewerkt. Dit lossen we op door niet tegelijkertijd in dezelfde file te werken, dit voorkomen we door goeie communicatie te hebben tussen de developers en dus duidelijk aangeven waaraan we gaan werken.
+Het moment dat als wij ons werk gaan mergen op Github krijgen wij merge problemen wanneer we in dezelfde script werken/hebben gewerkt. Dit lossen we op door niet tegelijkertijd in dezelfde file te werken, dit voorkomen we door goeie communicatie te hebben tussen de developers en dus duidelijk aangeven waaraan we gaan werken. Hieronder in onze Conventies zie je hoe wij werken in Unreal.
 
 [_**Code Conventies**_](https://github.com/LeonBoussen/Burrow/wiki/Code-Conventions)
 
