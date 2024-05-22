@@ -2,7 +2,7 @@
 
 ## Character/Team Selection
 
-Wij hebben een **Widget** gemaakt waarbij een start scherm komt te zien wanneer alle 4 de players zijn gejoined en die start scherm krijg je te zien op de Host. Achter deze **Widget** zit een code waarbij we een `OnClickEvent` hebben gemaakt voor elke **Button**. Wanneer 1 van deze **Buttons** word geclicked speelt hij de event af en zet hij de Character die gekozen is bij de behorende Player. Wij checken nadat een Player is gekozen welke dat is en zorgen ervoor met `SetEnabled` dat hij die gekozen Character uitzet voor de rest. Voor de rest checken wij nog dat de ThirdPerson de Hunter is en de FirstPerson de Defender is.
+Wij hebben een **Widget** gemaakt waarbij een start scherm komt te zien wanneer alle 4 de players zijn gejoined en die start scherm krijg je te zien op de Host. Achter deze **Widget** zit een code waarbij we een `OnClickEvent` hebben gemaakt voor elke **Button**. Wanneer 1 van deze **Buttons** word geclicked speelt hij de event af en zet hij de Character die gekozen is bij de behorende Player. Wij checken nadat een Player is gekozen welke dat is en zorgen ervoor met `SetEnabled` dat hij die gekozen Character uitzet voor de rest. Voor de rest checken wij nog dat de ThirdPerson de Hunter is en de FirstPerson de Defender is. Ook geven wij aan met `AssignCharacter` welke character je speelt, het ene team is konijnen en het andere team is dassen.
 
 ## 3th Person Camera 
 
