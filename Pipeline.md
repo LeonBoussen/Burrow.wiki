@@ -67,14 +67,14 @@ Het moment dat als wij ons werk gaan mergen op Github krijgen wij merge probleme
 # Problemen
 Tijdens het maken van onze game zijn wij tegen een aantal problemen aangelopen.
 
-Wij zijn later in de productie achter gekomen om dedicated server te maken inplaats van dat een speler de host is dat had ons veel Replication problemen kunnen voorkomen die we uiteindelijk niet allemaal hebben kunnen fixen. Wij zijn hier te laat mee gekomen maar dit is wel een les geweest voor de volgende keer.
+Wij zijn later in de productie achter gekomen om dedicated server te maken inplaats van dat een speler de host is dat had ons veel Replication problemen kunnen voorkomen die we uiteindelijk niet allemaal hebben kunnen fixen. Wij zijn hier te laat mee gekomen maar dit is wel een les geweest voor de volgende keer als we nog een Multiplayer game zouden willen maken.
 
 ### Hunter host
-Aan het begin van het project bij het maken van multiplayer met 2 verschillende rollen kwamen wij er achter dat de host van de game niet de Hunter role (third Person) kon spelen omdat hij dan niet kon bewegen. Als host kon je wel als Defender role (First Person) spelen. Maar alle clients konden wel als beide rollen spelen. Wij hebben dit in de laatste week opgelost. Dit is gelukt door de third person movement toe te voegen aan de first person `IMC default`. De `IMC default` is de movement code van unreal engine zelf. Door dit aan te passen kan je als host beide rollen weer spelen.
+Aan het begin van het project bij het maken van multiplayer met 2 verschillende rollen kwamen wij er achter dat de host van de game niet de Hunter role (third Person) kon spelen omdat hij dan niet kon bewegen. Als host kon je wel als Defender role (First Person) spelen. Maar alle clients konden wel als beide rollen spelen. Wij hebben dit in de laatste week opgelost. Dit is gelukt door de third person movement inputs toe te voegen aan de first person `IMC default`. De `IMC default` is de movement code van unreal engine zelf. Door dit aan te passen kan je als host beide rollen weer spelen.
 
-### Replication Items
+### Replication Items PickUp/Drop
 
-### Replication 
+Wij hadden een probleem dat de items opeens niet meer multiplayer based was met het droppen. Wij konden de items wel nog zien in de map en oppakken als elke speler, het moment dat je hem oppakte ging nog steeds alles goed, maar bij het droppen verdween de mesh van de item. Je kon wel nog colliden met de Item terwijl je hem niet zag. Het hele project hadden we hier geen last van tot het einde toen we iets nieuws hadden toegevoegd. Wij hadden een **Text** toegevoegd om duidelijk te geven bij de item. Maar door deze **Text** verdween de Items voor de clients. Wij zijn hier een hele dag mee bezig geweest en snapte er niks van. Op een gegeven moment realiseerde we dat het aan de Text code lag. Maar omdat we aan het einde van ons Project zaten hadden we niet genoeg tijd om dit op te lossen dus besloten we die **Text** weg te halen en de duidelijkheid van de `PickUp/Drop` items maar in de controls uit te leggen.
 
 ### Animatie Melee
 Bij het implementeren van animaties voor de melee feature werkten de animatie replication niet op de clients. Ook wilt de first person player niet terug gaan naar de default animatie sequence na het afspelen van de melee animatie. Dat hebben wij niet kunnen vinden waar het probleem zit dus wij hebben een een andere optie gebruikt waardoor na het afspelen van de melee animatie gaat hij naar een wandel animatie op loop waardoor het lijkt alsof je een beetje loopt. Deze animatie kan alleen gezien worden door de first person player omdat de replication niet werkt. Andere spelers kunnen ook de melee animatie niet zien en alleen de ren en idle animatie.
