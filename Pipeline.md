@@ -80,6 +80,9 @@ Wij hadden een probleem dat de items opeens niet meer multiplayer based was met 
 ### Animatie Melee
 Bij het implementeren van animaties voor de melee feature werkten de animatie replication niet op de clients. Ook wilt de first person player niet terug gaan naar de default animatie sequence na het afspelen van de melee animatie. Dat hebben wij niet kunnen vinden waar het probleem zit dus wij hebben een een andere optie gebruikt waardoor na het afspelen van de melee animatie gaat hij naar een wandel animatie op loop waardoor het lijkt alsof je een beetje loopt. Deze animatie kan alleen gezien worden door de first person player omdat de replication niet werkt. Andere spelers kunnen ook de melee animatie niet zien en alleen de ren en idle animatie.
 
+### Game Crash
+
+Onze game Crashed het moment dat de host een item dropt in de map. Het crashen is niet heel consistent want heel soms doet hij het wel nog. De crash is niet alleen wanneer we de game builden maar ook met testen in de engine, op dat moment crashed onze hele engine. Unreal geeft aan dat het aan memory zou kunnen liggen maar het moment dat wij oplossingen gingen proberen die we hebben opgezocht bleef het alsnog crashen. Wij hebben dit tot de dag van vandaag niet kunnen fixen omdat het een Unreal crash is van hun zelf. Dit is wel jammer want hierdoor mist de host 1 belangrijk ding.
 
 
 
