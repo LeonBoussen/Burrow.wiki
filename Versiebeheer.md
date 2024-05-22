@@ -2,7 +2,7 @@
 
 # Versiebeheer
 
-| Name                   | Version   | Action (A) | 
+| Name                   | Version   | Description | 
 | ---------------------- | -------- | ---------- | 
 
 |Scripts|         Prefix| 
