@@ -2,7 +2,7 @@
 
 Usertest  22/05/2024
 
--Hoe vonden ze het spel?
+Hoe vonden ze het spel?
 Duidelijkheid van de game was fijn.
 Het aspect van samenwerken en communicatie vonden ze heel leuk.
 Als het minder laggy was zou het leuker en duidelijker zijn om te spelen
