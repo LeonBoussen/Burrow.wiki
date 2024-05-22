@@ -67,6 +67,8 @@ Het moment dat als wij ons werk gaan mergen op Github krijgen wij merge probleme
 # Problemen
 Tijdens het maken van onze game zijn wij tegen een aantal problemen aangelopen.
 
+Wij zijn later in de productie achter gekomen om dedicated server te maken inplaats van dat een speler de host is dat had ons veel Replication problemen kunnen voorkomen die we uiteindelijk niet allemaal hebben kunnen fixen. Wij zijn hier te laat mee gekomen maar dit is wel een les geweest voor de volgende keer.
+
 ### Hunter host
 Aan het begin van het project bij het maken van multiplayer met 2 verschillende rollen kwamen wij er achter dat de host van de game niet de Hunter role (third Person) kon spelen omdat hij dan niet kon bewegen. Als host kon je wel als Defender role (First Person) spelen. Maar alle clients konden wel als beide rollen spelen. Wij hebben dit in de laatste week opgelost. Dit is gelukt door de third person movement toe te voegen aan de first person `IMC default`. De `IMC default` is de movement code van unreal engine zelf. Door dit aan te passen kan je als host beide rollen weer spelen.
 
