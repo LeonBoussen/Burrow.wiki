@@ -5,7 +5,7 @@
 |Scripts| Prefix|
 |---------------|-----------|
 
-| Unreal Engine | Version: 5.3.2 | Game Engine
+| Unreal Engine | Version: 5.3.2 | Game Engine |
 
 *  
 1. 
