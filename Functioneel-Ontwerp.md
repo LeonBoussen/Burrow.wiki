@@ -25,10 +25,11 @@ Je moet als Hunter dus 3 items inleveren in je inleverpunt die aangeven staat in
 Hierboven zie je een flowchart van de bedoeling van onze characters in de game, dit hebben wij gemaakt zodat het voor ons als developers zelf ook duidelijker werd wat gemaakt moest worden per character.
 
 ## Core Gameplay
-* Defender en de Hunter kunnen allebei lopen door de Burrow met WASD
-* De Hunter kan items oppakken met E vervolgens zie je linksboven op je beeldscherm dat je het item heb opgepakt en het verdwijnt ook in de wereld.
-* Bij het verzamelpunt kan de Hunter een item droppen die hij heb opgepakt en dat doet hij met E. 
+* Defender en de Hunter kunnen allebei lopen door de Burrow met `WASD`
+* De Hunter en Defender kunnen items oppakken met `E`. Als Defender kan je alleen je eigen Items oppakken en Hunter alleen de Items oppakken die gestolen moeten worden. De Defender ziet dan in zijn Tab Menu dat de item opgepakt is.
+* Bij het verzamelpunt kan de Hunter een item droppen die hij heb opgepakt en dat doet hij met `E`. De Defender hoeft natuurlijk niks in te leveren maar dropt ook de Items met `E` om ze neer te leggen tijdens het verstoppen.
 * De Defender kan de Hunter slaan met een schep, dit doet hij met door zijn linker muis knop te klikken. Je kan slaan door 1x op je muis te drukken, de snelheid van het slaan duurt even lang als de animatie zodat het zo seamless werkt.
+* Beide Characters hebben een Double Jump zodat je makkelijkere over de dingen heen komt die moeilijk te halen zijn en hierdoor variatie komt in de hoogtes. Dit doet hij door 2x `spatie` te klikken
 
 ## Melee
 Als de Defender role heb je een schep waarmee je de tegenstanders kan slaan om ze weer terug te sturen naar hun startpunt. Om te slaan druk je op je linkermuisknop en je kan zien waar je slaat door middel van een crosshair in het midden van je scherm. Ook zit er een kleine delay op van 1 seconden zodat je niet slaan kan spammen. Als een tegenstander een item vast heeft en jij slaat hem met de schep wordt het item op de grond gegooit en de tegenstander wordt weer terug gezet naar hun startpunt. Slaan heeft ook een animatie om te laten zie dat je de actie uitvoerd.
