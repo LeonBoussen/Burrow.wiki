@@ -11,35 +11,4 @@
 | Substance Painter      | 10.0.0    | Textures | 
 | Pro Create             | 5.3  | 2d art | 
 | Teams                  | 24091.213.2852.3731   | Files |
-| Discord                | 227.12 - Stable  | Communication |  
-
-
-
-
-* 
-1. 
-2. 
-
-* 
-1. 
-2. 
-
-* 
-1. 
-2. 
-
-*  
-1.  
-2. 
-
-* 
-1. 
-2.  
-
-* 
-1. 
-2. 
-
-* 
-1. 
-2.  
+| Discord                | 227.12 - Stable  | Communication | 
