@@ -90,3 +90,4 @@ Als je op de knop ESC drukt op je toetsenbord open je het pauze menu. In het pau
 ### Tab Menu
 Als Defender heb je een tab menu gekregen waarbij er items staan welke je moet stelen en welke je moet verdedigen. Je moet communiceren hierdoor naar jou Hunter welke Items hij moet pakken aangezien jij de enige bent die ze kan zien. Hieronder zie je hoe het eruit ziet in ons spel.
 
+![tabMenu](https://github.com/LeonBoussen/Burrow/assets/70886377/60c2cbe2-d8dc-4594-a1b4-37bad0b62da9)
