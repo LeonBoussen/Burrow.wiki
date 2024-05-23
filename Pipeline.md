@@ -84,6 +84,9 @@ Bij het implementeren van animaties voor de melee feature werkten de animatie re
 
 Onze game Crashed het moment dat de host een item dropt in de map. Het crashen is niet heel consistent want heel soms doet hij het wel nog. De crash is niet alleen wanneer we de game builden maar ook met testen in de engine, op dat moment crashed onze hele engine. Unreal geeft aan dat het aan memory zou kunnen liggen maar het moment dat wij oplossingen gingen proberen die we hebben opgezocht bleef het alsnog crashen. Wij hebben dit tot de dag van vandaag niet kunnen fixen omdat het een Unreal crash is van hun zelf. Dit is wel jammer want hierdoor mist de host 1 belangrijk ding.
 
+Lag
+Eerste probleem hadden wij lag in de game zitten omdat we met 4 mensen op dezelfde hotspot zitten want school internet blokkeert de port van Unreal communicatie ( port 7777 ). Games runnen niet goed op een hotspot dus we wouden met een desktop switch alle computers connecten via een LAN kabel. Hiervoor hebben wij eerst alle 4 computers verbonden aan een netwerk switch, daarna hebben wij in het configuratiescherm het netwerk adapter van LAN netwerk, hier hebben we elke computer een eigen ip adres gegeven. Daarna hebben wij de firewall open gezet op elke computer om de range van de gemaakte IP adressen toe te laten op alle verbindingen van deze IP adressen. Nu kunnen alle computer elkaar pingen ( communiceren ) in en uitkomende data, maar in Unreal 5.2 is er een bug geintroduceerd in de online subsystem waardoor ookal staat Use Lan aan hij alsnog WLan ( wifi ) wilt gebruiken en ookal zijn de configuratie files aangepast doet hij het alsnog niet.
+
 
 
 
