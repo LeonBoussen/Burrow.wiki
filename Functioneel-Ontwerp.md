@@ -69,6 +69,13 @@ Wanneer je een sessie joined krijg je een widget te zien met een speler count. w
 
 ![PlayersJoined](https://raw.githubusercontent.com/LeonBoussen/Burrow/Documentatie_visualsheet/DocumentatieFiles/Functioneel%20Ontwerp/SelectionScreen.jpg)
 
+## Win/Lose
+
+Je hebt natuurlijk een Win/Lose condition in onze game. Het moment dat je alle 3 de items heb ingeleverd in de put dan heb je de game gewonnen en word je na een map gestuurd waarbij aangegeven staat dat je gewonnen heb. Het moment dat je het verliezende team bent word je naar een Lose map gebracht en daar word dus duidelijk dat je niet gewonnen heb. 
+
+## Out of Bounce
+Wij hebben een out of bounce gemaakt omdat onze map soms beetje glitches heeft met colliding van de map en character zelf. Hierdoor hebben we gedaan als de item uit de map valt dat hij terug spawned bij zijn spawn positie waar die verstopt was. Dus als je het item verliest ergens moet je wel helemaal terug bij de plek waar je hem heb gevonden.
+
 ## UI
 ### Start Scherm
 In het startscherm staat een knop genaamt play. Als je daar op drukt ga je naar een ander startscherm met 2 opties. Je heb een knop met Host Session en een knop met Join Session. Als je op Host session drukt maak je een local server aan die door mensen op het zelfde netwerk in het spel kunnen joinen. En als je op Join Session drukt zoek je voor een locale server. Als er een is join je die en als er geen is aangemaakt of hij is al vol gebeurt en niks.
@@ -80,4 +87,6 @@ Wanneer er 4 spelers in een game zitten krijgt de server/host een scherm waar hi
 ### Pause Menu
 Als je op de knop ESC drukt op je toetsenbord open je het pauze menu. In het pauze menu staan er 3 knoppen. De Resume knop, De Controls knop en de Quit knop. Als je op de Resume knop drukt sluit het Pauze Menu en dan kan je weer verder spelen. Als je op de Controls knop drukt, open je een ander menu met de controls voor jou rol/character die je speelt. En als je op de Quit knop drukt sluit het spel af.
 
+### Tab Menu
+Als Defender heb je een tab menu gekregen waarbij er items staan welke je moet stelen en welke je moet verdedigen. Je moet communiceren hierdoor naar jou Hunter welke Items hij moet pakken aangezien jij de enige bent die ze kan zien. 
 
