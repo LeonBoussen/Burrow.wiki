@@ -4,7 +4,8 @@
 
 | Name                   | Version   | Description | 
 | ---------------------- | -------- | ---------- | 
-| Unreal Engine          | 5.3.2    | GameEngine | 
+| Unreal Engine          | 5.3.2    | GameEngine |
+| Trello                 | Latest    | Workspace  |  
 | Github                 | v2.45.1  | Files Hosting | 
 | Github Desktop         | 3.3.18  | Source Control | 
 | Blender                | 4.1/3.6   | Modeling Software | 
