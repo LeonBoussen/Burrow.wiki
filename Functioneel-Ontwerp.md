@@ -88,5 +88,5 @@ Wanneer er 4 spelers in een game zitten krijgt de server/host een scherm waar hi
 Als je op de knop ESC drukt op je toetsenbord open je het pauze menu. In het pauze menu staan er 3 knoppen. De Resume knop, De Controls knop en de Quit knop. Als je op de Resume knop drukt sluit het Pauze Menu en dan kan je weer verder spelen. Als je op de Controls knop drukt, open je een ander menu met de controls voor jou rol/character die je speelt. En als je op de Quit knop drukt sluit het spel af.
 
 ### Tab Menu
-Als Defender heb je een tab menu gekregen waarbij er items staan welke je moet stelen en welke je moet verdedigen. Je moet communiceren hierdoor naar jou Hunter welke Items hij moet pakken aangezien jij de enige bent die ze kan zien. 
+Als Defender heb je een tab menu gekregen waarbij er items staan welke je moet stelen en welke je moet verdedigen. Je moet communiceren hierdoor naar jou Hunter welke Items hij moet pakken aangezien jij de enige bent die ze kan zien. Hieronder zie je hoe het eruit ziet in ons spel.
 
