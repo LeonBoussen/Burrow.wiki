@@ -54,8 +54,23 @@ Wij zijn tijdens de productie achter gekomen dat we soms niet helemaal begrijpen
 Bij de Artist laten ze ook tijdens onze productie vaker hun werk zien, denk bijvoorbeeld aan wanneer ze schetsen hebben gemaakt van iets in de game dat ze feedback vragen voordat ze het gaan 3d modellen. Ze laten ook hun werk zien wanneer ze het 3d model hebben gebouwd en vragen ons ook hiervoor feedback. Daarna word het uiteindelijk in ons Unreal project gegooid om te kijken hoe het er dan uitziet en wat er mee gedaan kan worden.
 
 ### Art
+
+Productie afspraken
+- Thumbnails zijn vlug gemaakt en bedoeld om een idee over te brengen
+- Concept art volgt de styleguide en wordt altijd gecheckt onder alle artists
+- Vragen worden direct gesteld en onduidelijkheden direct aangegeven
+- 2D art wordt gemaakt op een 1920x1080 canvas en volgen de ‘Naming Conventions’
+
 ### Modeling
-### Animations
+
+Productie afsprakeb
+- In Blender gebruik je scale op meters, en apply je al je transformations voor het exporteren
+- In Blender gebruiken we de Crease-Modeling workflow
+- 3D assets bevatten geen N-gons, geen dubbele faces, geen flipped normals en volgen de ‘Naming Conventions’
+- In Substance Painter wordt de zelfgemaakte Smart Materials en export preset gebruikt, en de afgesproken baking settings toegepast
+- Textures zijn 2048x2048 en volgen de ‘Naming Conventions’
+- In Unreal worden de assets met een x 100 scale geïmporteerd en blijven de mappen schoon en overzichtelijk
+
 
 ### Scripting 
 
