@@ -63,7 +63,7 @@ Productie afspraken
 
 ### Modeling
 
-Productie afsprakeb
+Productie afspraken
 - In Blender gebruik je scale op meters, en apply je al je transformations voor het exporteren
 - In Blender gebruiken we de Crease-Modeling workflow
 - 3D assets bevatten geen N-gons, geen dubbele faces, geen flipped normals en volgen de ‘Naming Conventions’
