@@ -80,6 +80,8 @@ Wij hebben een out of bounce gemaakt omdat onze map soms beetje glitches heeft m
 ### Start Scherm
 In het startscherm staat een knop genaamt play. Als je daar op drukt ga je naar een ander startscherm met 2 opties. Je heb een knop met Host Session en een knop met Join Session. Als je op Host session drukt maak je een local server aan die door mensen op het zelfde netwerk in het spel kunnen joinen. En als je op Join Session drukt zoek je voor een locale server. Als er een is join je die en als er geen is aangemaakt of hij is al vol gebeurt en niks.
 
+![Startscherm](https://github.com/LeonBoussen/Burrow/assets/70941003/d92e807b-aa23-471d-91c2-210bbc8c3db4)
+
 ### Team en Rol Selector
 Wanneer er 4 spelers in een game zitten krijgt de server/host een scherm waar hij kan kiezen welke speler in welk team zit en welke rol ze krijgen. Dit bespreek je dan samen zodat je kan kiezen wie bij wie hoort en welke character je speelt. De 2 keuzes vallen onder **hunter** of **defender**. De hunter is hierbij dus degene die de spullen moet stelen waarbij de defender dus de items moet beschermen. Het moment dat alle 4 de spelers zijn aangegeven bij hun team dan kan de host op start klikken en dan spawn je in de map op de aangegeven spawn positie en begint de game.
  
