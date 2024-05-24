@@ -76,6 +76,9 @@ _Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest
 
 ***
 
+| Name                   | Date   | Description | 
+| ---------------------- | -------- | ---------- | 
+| Usertest          | 23-05-2024    | Third Game Played |
 
 Derde Test
 
