@@ -41,10 +41,14 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 ![OutOfBounce System](https://github.com/LeonBoussen/Burrow/assets/70941003/6d9d4d88-8380-4540-887d-32249ce8ba44)
 
 ## Win/Lose System
+![Win/Lose System](https://github.com/LeonBoussen/Burrow/assets/70941003/00e7f79c-98f4-41c9-82dc-6955c42bd2d0)
+
 
 ## UI
 
 ### Start/Pause/Quit
+![Start](https://github.com/LeonBoussen/Burrow/assets/70941003/8baa9440-310c-4271-ac7f-994b151a6589)
+![Pause](https://github.com/LeonBoussen/Burrow/assets/70941003/4bcff6dc-f4e8-4313-8d8e-b7080f7d0ba6)
 
 ### Tab Widget
 
