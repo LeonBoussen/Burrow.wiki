@@ -38,12 +38,14 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 ![Drop](https://github.com/LeonBoussen/Burrow/assets/70941003/9c52f12c-ff63-42e1-8b8e-610d38972ce9)
 
 ## OutOfBounce System
-BP_OutBounds is een blueprint met een triggerbox. Wanneer een GameObject in deze triggerbox komt probeert hij als dit object te casten naar BP_Items, wanneer het object geen BP_item is zal de cast falen en gebeurd er niks, wanneer het object wel een BP_item is zal hij de static mesh van de item opvragen, aan de hand van welk item het is zal hij terug teleporteren naar het orginele spawn point.
+`BP_OutBounds` is een blueprint met een **triggerbox**. Wanneer een **GameObject** in deze **triggerbox** komt probeert hij als dit object te casten naar `BP_Item`, wanneer het object geen `BP_item` is zal de cast falen en gebeurd er niks, wanneer het object wel een `BP_item` is zal hij de static mesh van de item opvragen, aan de hand van welk item het is zal hij terug teleporteren naar het orginele spawn point.
 
 ![OutOfBounce System](https://github.com/LeonBoussen/Burrow/assets/70941003/6d9d4d88-8380-4540-887d-32249ce8ba44)
 
 ## Win/Lose System
 ![Win/Lose System](https://github.com/LeonBoussen/Burrow/assets/70941003/00e7f79c-98f4-41c9-82dc-6955c42bd2d0)
+
+In onze Win/Lose system casten wij als eerst naar het script `BP_Item`. Daarna kunnen wij dus de items gebruiken en laten herkennen met het `PickUp` systeem. Vervolgens doen we voor elke item een check of het item is ingeleverd. Het moment dat een Item is ingeleverd dan weet hij dat en checked hij voor elk item die gelinked staat per team. Het moment dat 1 van de teams dus alle 3 de Items heb ingeleverd dan runt hij door naar een andere code waarbij wij aangeven van is alles ingeleverd dan word je locatie veranderd naar een win map. Het moment dat je dus niet alle items heb ingeleverd maar het andere team wel dan word je locatie aangepast na de Lose map.
 
 
 ## UI
