@@ -6,10 +6,9 @@ Wij hebben een multiplayer game en hierdoor vallen de usertest die bij elkaar st
 ***
 
 
-| Name                   | Version   | Description | 
+| Name                   | Date   | Description | 
 | ---------------------- | -------- | ---------- | 
-| Unreal Engine          | 5.3.2    | GameEngine |
-| Trello                 | Latest    | Workspace  |  
+| Usertest          | 22-05-2024    | First Game Played |
 
 
 https://youtu.be/bDkxsfPMatI
