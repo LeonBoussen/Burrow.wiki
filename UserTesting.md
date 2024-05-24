@@ -12,6 +12,9 @@ https://youtu.be/-mSXSNytWCs
 
 https://youtu.be/UnK7UU1AcOk
 
+***
+
+
 Tweede game Test
 
 https://youtu.be/-Y9wVdR4IOA
@@ -19,6 +22,9 @@ https://youtu.be/-Y9wVdR4IOA
 https://youtu.be/lFagtJn36FA
 
 https://youtu.be/Vzd9CEZ9ZmI
+
+***
+
 
 **Hoe vonden ze het spel?**
 
@@ -58,11 +64,19 @@ _Een van de bunnies heeft geen animaties. (host)_
 
 _Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest gemaakt die dus hieronder staan._
 
+
+***
+
+
 Derde Test
 
 https://youtu.be/jiSzh-cXGwk
 
 https://youtu.be/3kFO8KKJFJQ
+
+
+***
+
 
 De lagg die we hadden en dan nog iets met dat de items iets duidelijker moesten.
 
