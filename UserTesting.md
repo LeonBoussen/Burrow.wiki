@@ -20,3 +20,7 @@ Style is heel cool.
 Menu past ook bij de vibe van het spel.
 De animaties van karakters niet opgemerkt dus dat hoeft niet meer een focus punt hoef te zijn.
 Een van de bunnies heeft geen animaties. (host)
+
+https://youtu.be/-Y9wVdR4IOA
+https://youtu.be/lFagtJn36FA
+https://youtu.be/Vzd9CEZ9ZmI
