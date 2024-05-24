@@ -26,7 +26,6 @@ Voor de melee hadden we een aantal opties waaronder: ```Hit/Triggerbox``` of ```
 
 ![Melee code](https://github.com/LeonBoussen/Burrow/assets/70941003/23fc979b-ec4f-4c88-966c-6b81acd0cf0a)
 
-
 ## Pickup
 Bij het pickup systeem hebben wij gekozen om een trigger box te gebruiken, deze triggerbox zit rondom het item wat je zou kunnen oppakken met de keybind `E`. Wij hebben dit gemaakt met een blueprint systeem waarbij als de blueprint in de scene sleept je de item op de lege static mesh kan invullen en hij altijd opgepakt kan worden maakt niet uit wat voor item.
 
@@ -36,7 +35,7 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 
 ## DropSystem
 
-Bij ons DropSystem heb wij gedaan het moment dat je op E klikt dan laat de player het item los, dit doen we door de het equiped item te herkennen vervolgens gebruiken wij een spawn system van unreal om de locatie te checken wanneer hij dropt, Daarnaast zorgen we ervoor dat hij wanneer je dropt nog steeds de goeie Team Id heeft en zetten we de pyhsics ook opnieuw aan want die zetten we uit wanneer je oppakt anders collide je er tegen aan. Daarnaast zit er ook in de code dat het moment dat je dood word geslagen je de Item dropt en dat runt hij met dezelfde code.
+Bij ons **DropSystem** heb wij gedaan het moment dat je op `E` klikt dan laat de player het item los, dit doen we door de het `Equiped Item` te herkennen vervolgens gebruiken wij een Spawn system van Unreal om de locatie te checken wanneer en waar hij dropt, Daarnaast zorgen we ervoor dat hij wanneer je dropt nog steeds de goeie Team Id heeft en zetten we de **Pyhsics** ook opnieuw aan want die zetten we uit wanneer je oppakt anders Collide je er tegen aan. Daarnaast zit er ook in de code dat het moment dat je dood word geslagen je de Item dropt en dat runt hij met dezelfde code.
 
 ![Drop](https://github.com/LeonBoussen/Burrow/assets/70941003/9c52f12c-ff63-42e1-8b8e-610d38972ce9)
 
@@ -55,7 +54,7 @@ In onze Win/Lose system casten wij als eerst naar het script `BP_Item`. Daarna k
 
 ### Start/Pause/Quit
 
-Onze Start is gemaakt met wanneer je op een button clicked dan removed hij eerst alle widget wat horen bij het startmenu en vervolgens daarna kan je de teams kiezen welke character wie word, dit herkent hij door Player Controller op te vragen en dan zijn er maximaal 4 players dus hij vraagt ze voor alle 4. Dan assigned hij elk character die gekozen is door de host en spawned hij die characters in de map. Daarna klik je op start en dan removed hij nog eens alle widgets en dan begint de game.
+Onze Start is gemaakt met wanneer je op een button clicked dan removed hij eerst alle **widget** wat horen bij het startmenu en vervolgens daarna kan je de teams kiezen welke character wie word, dit herkent hij door `Player Controller` op te vragen en dan zijn er maximaal 4 players dus hij vraagt ze voor alle 4. Dan assigned hij elk **character** die gekozen is door de host en spawned hij die characters in de map. Daarna klik je op start en dan removed hij nog eens alle **widgets** en dan begint de game.
 
 ![Start](https://github.com/LeonBoussen/Burrow/assets/70941003/8baa9440-310c-4271-ac7f-994b151a6589)
 
@@ -64,7 +63,7 @@ Ons **Pause Menu** werkt op het moment dat je op ESC drukt dan klik je op pauze 
 ![Pause](https://github.com/LeonBoussen/Burrow/assets/70941003/4bcff6dc-f4e8-4313-8d8e-b7080f7d0ba6)
 
 ### Tab Widget
-De Firstperson die heeft een Tab menu en wat er dus gebeurt is wanneer je op tab drukt checked hij in welk team je zit en spawned hij de widget in die aangegeven is aan je team id. In elk menu bevat dan informatie waar staat welke items er gestolen moeten worden en welk items je zelf moet verdedigen
+De Firstperson die heeft een **Tab menu** en wat er dus gebeurt is wanneer je op tab drukt checked hij in welk team je zit en spawned hij de **widget** in die aangegeven is aan je team id. In elk menu bevat dan informatie waar staat welke items er gestolen moeten worden en welk items je zelf moet verdedigen
 Hieronder zie je hoe we de Tab menu hebben gemaakt.
 
 ![Tab1](https://github.com/LeonBoussen/Burrow/assets/70941003/ad462751-019c-4fb5-9f5e-bc29847b6394)
