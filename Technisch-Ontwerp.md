@@ -65,6 +65,7 @@ Ons **Pause Menu** werkt op het moment dat je op ESC drukt dan klik je op pauze 
 ### Tab Widget
 De Firstperson die heeft een **Tab menu** en wat er dus gebeurt is wanneer je op tab drukt checked hij in welk team je zit en spawned hij de **widget** in die aangegeven is aan je team id. In elk menu bevat dan informatie waar staat welke items er gestolen moeten worden en welk items je zelf moet verdedigen
 Hieronder zie je hoe we de Tab menu hebben gemaakt.
+De FirstPerosn die heeft een **Tab Menu** en wij hebben dus een `bool` gemaakt het moment dat hij item in menu heb dan zet hij de `bool` op `true` en gaat hij eerst nog je `Team id` checken en dan je widget spawnen van welke team je bent, wij linken team **widgets** via een **custom event** en daar geeft hij dus aan welk team je bent en dan moment dat je weer op tab klikt dan zet hij de `bool` weer `false` en gaat je menu weg.
 
 ![Tab1](https://github.com/LeonBoussen/Burrow/assets/70941003/ad462751-019c-4fb5-9f5e-bc29847b6394)
 
