@@ -82,14 +82,14 @@ https://youtu.be/3kFO8KKJFJQ
 ***
 
 
-De lagg die we hadden en dan nog iets met dat de items iets duidelijker moesten.
+_De lagg die we hadden en dan nog iets met dat de items iets duidelijker moesten._
 
-Voor de rest vonden ze de art mooi en speelde de game gewoon goed en vonden ze het ook leuk.
+_Voor de rest vonden ze de art mooi en speelde de game gewoon goed en vonden ze het ook leuk._
 
-De style paste goed bij het spel. 
+_De style paste goed bij het spel._ 
 
-De props waren mooi. 
+_De props waren mooi. _
 
-De movement voelde goed.
+_De movement voelde goed._
 
-Het samenwerken systeem vonden ze leuk hoe dat werkte en communicatie is daardoor leuk.
+_Het samenwerken systeem vonden ze leuk hoe dat werkte en communicatie is daardoor leuk._
