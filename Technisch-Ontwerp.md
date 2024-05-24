@@ -54,7 +54,13 @@ In onze Win/Lose system casten wij als eerst naar het script `BP_Item`. Daarna k
 ## UI
 
 ### Start/Pause/Quit
+
+Onze Start is gemaakt met wanneer je op een button clicked dan removed hij eerst alle widget wat horen bij het startmenu en vervolgens daarna kan je de teams kiezen welke character wie word, dit herkent hij door Player Controller op te vragen en dan zijn er maximaal 4 players dus hij vraagt ze voor alle 4. Dan assigned hij elk character die gekozen is door de host en spawned hij die characters in de map. Daarna klik je op start en dan removed hij nog eens alle widgets en dan begint de game.
+
 ![Start](https://github.com/LeonBoussen/Burrow/assets/70941003/8baa9440-310c-4271-ac7f-994b151a6589)
+
+Ons **Pause Menu** werkt op het moment dat je op ESC drukt dan klik je op pauze en dan kan je na controls gaan of je kan op **Quit** game drukken. Als je op ESC drukt dan opent hij een widget die aangegeven staat als **Pause Menu** Daarna cast hij naar het script van **Pause menu** waarin wij als eerst checken of je **Hunter** of **Defender** bent. Want de Hunter en Defender hebben 2 verschillende controls settings. Daarnaast kan je ook op **Resume** klikken en dan gaat de game verder voor je en removed hij de widget van je beeld. Ook maken wij het moment dat je op **Quit** klikt dat de game afsluit. Het moment dat de host dit doet dan sluit het voor iedereen af.
+
 ![Pause](https://github.com/LeonBoussen/Burrow/assets/70941003/4bcff6dc-f4e8-4313-8d8e-b7080f7d0ba6)
 
 ### Tab Widget
@@ -67,6 +73,5 @@ Hieronder zie je dat het moment dat 1 van items word opgepakt in de map dan past
 
 ![Tab2](https://github.com/LeonBoussen/Burrow/assets/70941003/e0a23303-2153-4827-bc01-06d2a44551cd)
 
-## 
 
 
