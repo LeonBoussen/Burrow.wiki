@@ -36,7 +36,7 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 
 ## DropSystem
 
-Bij ons DropSystem heb wij gedaan het moment dat je op E klikt dan laat de player het item los, dit doen we door de
+Bij ons DropSystem heb wij gedaan het moment dat je op E klikt dan laat de player het item los, dit doen we door de het equiped item te herkennen vervolgens gebruiken wij een spawn system van unreal om de locatie te checken wanneer hij dropt, Daarnaast zorgen we ervoor dat hij wanneer je dropt nog steeds de goeie Team Id heeft en zetten we de pyhsics ook opnieuw aan want die zetten we uit wanneer je oppakt anders collide je er tegen aan. Daarnaast zit er ook in de code dat het moment dat je dood word geslagen je de Item dropt en dat runt hij met dezelfde code.
 
 ![Drop](https://github.com/LeonBoussen/Burrow/assets/70941003/9c52f12c-ff63-42e1-8b8e-610d38972ce9)
 
@@ -46,10 +46,10 @@ Bij ons DropSystem heb wij gedaan het moment dat je op E klikt dan laat de playe
 ![OutOfBounce System](https://github.com/LeonBoussen/Burrow/assets/70941003/6d9d4d88-8380-4540-887d-32249ce8ba44)
 
 ## Win/Lose System
-![Win/Lose System](https://github.com/LeonBoussen/Burrow/assets/70941003/00e7f79c-98f4-41c9-82dc-6955c42bd2d0)
 
 In onze Win/Lose system casten wij als eerst naar het script `BP_Item`. Daarna kunnen wij dus de items gebruiken en laten herkennen met het `PickUp` systeem. Vervolgens doen we voor elke item een check of het item is ingeleverd. Het moment dat een Item is ingeleverd dan weet hij dat en checked hij voor elk item die gelinked staat per team. Het moment dat 1 van de teams dus alle 3 de Items heb ingeleverd dan runt hij door naar een andere code waarbij wij aangeven van is alles ingeleverd dan word je locatie veranderd naar een win map. Het moment dat je dus niet alle items heb ingeleverd maar het andere team wel dan word je locatie aangepast na de Lose map.
 
+![Win/Lose System](https://github.com/LeonBoussen/Burrow/assets/70941003/00e7f79c-98f4-41c9-82dc-6955c42bd2d0)
 
 ## UI
 
