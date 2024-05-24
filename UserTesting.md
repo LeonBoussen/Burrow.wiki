@@ -57,7 +57,7 @@ _De inleverbox moet wat duidelijker voor de speler en de karakter moet ook versc
 
 _De items highlighten van je eigen items zodat je dat makkelijker kan verdedigen en zou het spel veel leuker maken._
 
-_Een van de spelers zou het fijn vinden om voor de hunter ook 3rd person te hebben zonder in de map te zoomen zodat de speler weet of er iemand achter hem staat_.
+_Een van de spelers zou het fijn vinden om voor de Defender ook 3rd person te hebben zonder in de map te zoomen zodat de speler weet of er iemand achter hem staat_.
 
 _Er is nog geen geluid in het spel._
 
@@ -71,10 +71,10 @@ _De animaties van karakters niet opgemerkt dus dat hoeft niet meer een focus pun
 
 _Een van de bunnies heeft geen animaties. (host)_
 
-_Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest gemaakt die dus hieronder staan._
-
 
 ***
+
+Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest gemaakt die dus hieronder staan.
 
 | Name                   | Date   | Description | 
 | ---------------------- | -------- | ---------- | 
