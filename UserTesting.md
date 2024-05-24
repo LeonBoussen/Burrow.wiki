@@ -20,42 +20,43 @@ https://youtu.be/lFagtJn36FA
 
 https://youtu.be/Vzd9CEZ9ZmI
 
-Hoe vonden ze het spel?
+**Hoe vonden ze het spel?**
 
-Duidelijkheid van de game was fijn.
+_Duidelijkheid van de game was fijn._
 
-Het aspect van samenwerken en communicatie vonden ze heel leuk.
+_Het aspect van samenwerken en communicatie vonden ze heel leuk._
 
-Als het minder laggy was zou het leuker en duidelijker zijn om te spelen.
+_Als het minder laggy was zou het leuker en duidelijker zijn om te spelen._
 
-De view was even wennen voor iedereen.
+_De view was even wennen voor iedereen._
 
-De sensitivity voelde ook nogal hoog.
+_De sensitivity voelde ook nogal hoog._
 
-Een van de spelers vind het scrollen andersom vreemd en dat je heel snel van zoom veranderd.
+_Een van de spelers vind het scrollen andersom vreemd en dat je heel snel van zoom veranderd._
 
-De jump voelde nog een beetje clunky.
+_De jump voelde nog een beetje clunky._
 
-De kamers waren moeilijk te navigeren vooral wanneer je een schep in je hand hebt en geen focus zet op de environment.
+_De kamers waren moeilijk te navigeren vooral wanneer je een schep in je hand hebt en geen focus zet op de environment._
 
-De inleverbox moet wat duidelijker voor de speler en de karakter moet ook verschillend zijn (3rd person en first person view).
+_De inleverbox moet wat duidelijker voor de speler en de karakter moet ook verschillend zijn (3rd person en first person view)._
 
-De items highlighten van je eigen items zodat je dat makkelijker kan verdedigen en zou het spel veel leuker maken.
+_De items highlighten van je eigen items zodat je dat makkelijker kan verdedigen en zou het spel veel leuker maken._
 
-Een van de spelers zou het fijn vinden om voor de hunter ook 3rd person te hebben zonder in de map te zoomen zodat de speler weet of er iemand achter hem staat.
+_Een van de spelers zou het fijn vinden om voor de hunter ook 3rd person te hebben zonder in de map te zoomen zodat de speler weet of er iemand achter hem staat_.
 
-Er is nog geen geluid in het spel.
-Lens flare onlogisch.
+_Er is nog geen geluid in het spel._
 
-Style is heel cool.
+_Lens flare onlogisch._
 
-Menu past ook bij de vibe van het spel.
+_Style is heel cool._
 
-De animaties van karakters niet opgemerkt dus dat hoeft niet meer een focus punt hoef te zijn.
+_Menu past ook bij de vibe van het spel._
 
-Een van de bunnies heeft geen animaties. (host)
+_De animaties van karakters niet opgemerkt dus dat hoeft niet meer een focus punt hoef te zijn._
 
-Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest gemaakt die dus hieronder staan.
+_Een van de bunnies heeft geen animaties. (host)_
+
+_Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest gemaakt die dus hieronder staan._
 
 Derde Test
 
