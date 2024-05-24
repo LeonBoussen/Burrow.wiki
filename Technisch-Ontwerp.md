@@ -52,10 +52,12 @@ BP_OutBounds is een blueprint met een triggerbox. Wanneer een GameObject in deze
 ![Pause](https://github.com/LeonBoussen/Burrow/assets/70941003/4bcff6dc-f4e8-4313-8d8e-b7080f7d0ba6)
 
 ### Tab Widget
-Wanneer je op `TAB` drukt als first person gaat het item menu open. Elk item menu bevat de informatie van jou eigen team waardoor je kan zien wat je moet oppakken. Dit is gedaan met `teamID`.
 De Firstperson die heeft een Tab menu en wat er dus gebeurt is wanneer je op tab drukt checked hij in welk team je zit en spawned hij de widget in die aangegeven is aan je team id. In elk menu bevat dan informatie waar staat welke items er gestolen moeten worden en welk items je zelf moet verdedigen
+Hieronder zie je hoe we de Tab menu hebben gemaakt.
 
 ![Tab1](https://github.com/LeonBoussen/Burrow/assets/70941003/ad462751-019c-4fb5-9f5e-bc29847b6394)
+
+Hieronder zie je dat het moment dat 1 van items word opgepakt in de map dan past hij de `widget` aan met dat de item opgepakt is en krijg  je in het **Tab menu** een andere aangegeven foto te zien waardoor er duidelijk is dat je item is opgepakt. Wij doen dit door in een `Loop` te checken welke item is opgepakt en hij gaat langs elk item in de `widget` tot hij herkent welke mesh dan is opgepakt en geeft hij die in de **Tab menu** aan welk item dat was.
 ![Tab2](https://github.com/LeonBoussen/Burrow/assets/70941003/e0a23303-2153-4827-bc01-06d2a44551cd)
 
 ## 
