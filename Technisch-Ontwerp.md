@@ -4,26 +4,41 @@
 
 Wij hebben een **Widget** gemaakt waarbij een start scherm komt te zien wanneer alle 4 de players zijn gejoined en die start scherm krijg je te zien op de Host. Achter deze **Widget** zit een code waarbij we een `OnClickEvent` hebben gemaakt voor elke **Button**. Wanneer 1 van deze **Buttons** word geclicked speelt hij de event af en zet hij de Character die gekozen is bij de behorende Player. Wij checken nadat een Player is gekozen welke dat is en zorgen ervoor met `SetEnabled` dat hij die gekozen Character uitzet voor de rest. Voor de rest checken wij nog dat de ThirdPerson de Hunter is en de FirstPerson de Defender is. Ook geven wij aan met `AssignCharacter` welke character je speelt, het ene team is konijnen en het andere team is dassen.
 
+![Character Select1](https://github.com/LeonBoussen/Burrow/assets/70941003/f975f17e-bbb2-4876-a8b9-48fa443f66aa)
+
+![Character Select2](https://github.com/LeonBoussen/Burrow/assets/70941003/97b4cdba-086b-4749-ab9f-8711d409c6f6)
+
 ## 3th Person Camera 
 
 ### Camera Lock
 Onze 3th Person **Camera Lock** werkt met `View Pitch Min/Max` en `View Yaw Min/Max`. Onze Code staat gelinked aan de code van de Camera die zelf gemaakt is door Unreal Engine Developers bij de standaard code van ThirdPerson. Met `View Pitch` en `View Yaw` kunnen wij een minimum en maximum **Rotation** aangeven tot hoe ver de camera kan roteren. Wij hebben dit gedaan zodat je niet door de hele map kan rondraaien en je dan je **Character** kwijt bent.
 
+![Camera Lock](https://github.com/LeonBoussen/Burrow/assets/70941003/b7fea3e4-ea43-4fb5-905e-f40b301ad5e2)
+
 ### Camera Zoom 
 
-Wij hebben met de camera lock een manier gevonden waarbij we 3 aangeven coördinaten mee geven het moment dat je uitzoomt. Je heb de standaard verte van de camera en dan daarna elke keer dat je `Mouse Wheel Down` doet dan zoom je per coördinaat uit op de aangegeven waarde. Je kan ook opnieuw weer inzoomen door `Mouse Wheel Up` te doen en dan word je weer met dezelfde waarde die aangegeven zijn ingezoomd. Wij hebben deze Mechanic toegevoegd omdat de 3th Person dan de hele map kan zien en de FirstPerson hiermee kan helpen.  
+Wij hebben met de camera lock een manier gevonden waarbij we 3 aangeven coördinaten mee geven het moment dat je uitzoomt. Je heb de standaard verte van de camera en dan daarna elke keer dat je `Mouse Wheel Down` doet dan zoom je per coördinaat uit op de aangegeven waarde. Je kan ook opnieuw weer inzoomen door `Mouse Wheel Up` te doen en dan word je weer met dezelfde waarde die aangegeven zijn ingezoomd. Wij hebben deze Mechanic toegevoegd omdat de 3th Person dan de hele map kan zien en de FirstPerson hiermee kan helpen. 
+
+![Zoom1](https://github.com/LeonBoussen/Burrow/assets/70941003/c77b8691-011b-4ccd-a3d5-b8c830159d76) 
 
 ## Melee
 Voor de melee hadden we een aantal opties waaronder: ```Hit/Triggerbox``` of ```Line Trace```. Wij hebben gekozen voor de ```Line Trace``` omdat er gewoon in 1 rechte lijn wordt gekeken en dan checkt of er een speler in zit. Je slaat door op je `linker muisknop` te drukken. Als er een speler in de lijn zit, wordt de speler verwijderd uit de wereld en wordt weer terug gezet bij hun startpunt. De lijn grote wordt bepaald door ******2 ontzichtbare arrows****** die voor de camera van de speler staan, waarvan het begin en eindpunt wordt gebruikt voor de lengte. Ook werkt het consistenter dan een ```hit/triggerbox``` omdat de code uitgebreider is en omdat dat met een animatie werkt die de speler moet raken waardoor het soms lijkt dat je de speler wel raakt maar dat je dat eigenlijk niet doet.
+
+![Melee code](https://github.com/LeonBoussen/Burrow/assets/70941003/23fc979b-ec4f-4c88-966c-6b81acd0cf0a)
+
 
 ## Pickup
 Bij het pickup systeem hebben wij gekozen om een trigger box te gebruiken, deze triggerbox zit rondom het item wat je zou kunnen oppakken met de keybind `E`. Wij hebben dit gemaakt met een blueprint systeem waarbij als de blueprint in de scene sleept je de item op de lege static mesh kan invullen en hij altijd opgepakt kan worden maakt niet uit wat voor item.
 
 Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Array` maken die linked staat aan de `PickUp` functie, wij hebben het object gelinked als `Target Actor` en dus wanneer het true is dan pakt hij de item op. Wij hebben vervolgens gemaakt dat je een `Static Mesh` heb die standaard leeg is op onze item blueprint zodat je niet elke keer het script opnieuw ergens op moet slepen maar je 1x in de scene je blueprint hoeft te plaatsen en dan daar altijd een item kan toevoegen en die je altijd kan oppakken, het enige wat je zelf wel steeds moet aanpassen is de triggerbox dat die evengroot is als het item die je wilt oppakken. Vervolgens checken wij welke item model gelinked staat aan de `Target` en dat is het item die je dan in je hand ziet als je het vasthoudt. Vervolgens doen we waarbij we de item `Setten` een check met `SetVisibility` of je het item vast heb, als deze op true staat dan destroyed hij het object wat je net heb opgepakt 
 
+![Pickup](https://github.com/LeonBoussen/Burrow/assets/70941003/b5b37cf8-deae-4bd0-b148-5143e5a0e790)
+
 ## DropSystem
+![Drop](https://github.com/LeonBoussen/Burrow/assets/70941003/9c52f12c-ff63-42e1-8b8e-610d38972ce9)
 
 ## OutOfBounce System
+![OutOfBounce System](https://github.com/LeonBoussen/Burrow/assets/70941003/6d9d4d88-8380-4540-887d-32249ce8ba44)
 
 ## Win/Lose System
 
@@ -32,6 +47,8 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 ### Start/Pause/Quit
 
 ### Tab Widget
+
+![Tab](https://github.com/LeonBoussen/Burrow/assets/70941003/ad462751-019c-4fb5-9f5e-bc29847b6394)
 
 ## 
 
