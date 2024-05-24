@@ -80,8 +80,6 @@ _Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest
 | ---------------------- | -------- | ---------- | 
 | Usertest          | 23-05-2024    | Third Game Played |
 
-Derde Test
-
 https://youtu.be/jiSzh-cXGwk
 
 https://youtu.be/3kFO8KKJFJQ
