@@ -39,6 +39,7 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 
 ## OutOfBounce System
 BP_OutBounds is een blueprint met een triggerbox. Wanneer een GameObject in deze triggerbox komt probeert hij als dit object te casten naar BP_Items, wanneer het object geen BP_item is zal de cast falen en gebeurd er niks, wanneer het object wel een BP_item is zal hij de static mesh van de item opvragen, aan de hand van welk item het is zal hij terug teleporteren naar het orginele spawn point.
+
 ![OutOfBounce System](https://github.com/LeonBoussen/Burrow/assets/70941003/6d9d4d88-8380-4540-887d-32249ce8ba44)
 
 ## Win/Lose System
@@ -58,6 +59,7 @@ Hieronder zie je hoe we de Tab menu hebben gemaakt.
 ![Tab1](https://github.com/LeonBoussen/Burrow/assets/70941003/ad462751-019c-4fb5-9f5e-bc29847b6394)
 
 Hieronder zie je dat het moment dat 1 van items word opgepakt in de map dan past hij de `widget` aan met dat de item opgepakt is en krijg  je in het **Tab menu** een andere aangegeven foto te zien waardoor er duidelijk is dat je item is opgepakt. Wij doen dit door in een `Loop` te checken welke item is opgepakt en hij gaat langs elk item in de `widget` tot hij herkent welke mesh dan is opgepakt en geeft hij die in de **Tab menu** aan welk item dat was.
+
 ![Tab2](https://github.com/LeonBoussen/Burrow/assets/70941003/e0a23303-2153-4827-bc01-06d2a44551cd)
 
 ## 
