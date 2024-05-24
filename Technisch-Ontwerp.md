@@ -38,7 +38,7 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 ![Drop](https://github.com/LeonBoussen/Burrow/assets/70941003/9c52f12c-ff63-42e1-8b8e-610d38972ce9)
 
 ## OutOfBounce System
-`BP_OutBounds` is een blueprint met een **triggerbox**. Wanneer een **GameObject** in deze **triggerbox** komt probeert hij als dit object te casten naar `BP_Item`, wanneer het object geen `BP_item` is zal de cast falen en gebeurd er niks, wanneer het object wel een `BP_item` is zal hij de static mesh van de item opvragen, aan de hand van welk item het is zal hij terug teleporteren naar het orginele spawn point.
+`BP_OutBounds` is een blueprint met een **triggerbox**. Wanneer een **GameObject** in deze **triggerbox** komt probeert hij als dit object te casten naar `BP_Item`, wanneer het object geen `BP_item` is zal de cast falen en gebeurd er niks, wanneer het object wel een `BP_item` is zal hij de static mesh van de item opvragen, aan de hand van welk item het is zal hij terug teleporteren naar het orginele spawn point. 
 
 ![OutOfBounce System](https://github.com/LeonBoussen/Burrow/assets/70941003/6d9d4d88-8380-4540-887d-32249ce8ba44)
 
