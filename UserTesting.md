@@ -94,7 +94,7 @@ _Voor de rest vonden ze de art mooi en speelde de game gewoon goed en vonden ze 
 
 _De style paste goed bij het spel._ 
 
-_De props waren mooi. _
+_De props waren mooi._
 
 _De movement voelde goed._
 
