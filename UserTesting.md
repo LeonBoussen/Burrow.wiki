@@ -5,6 +5,7 @@ Usertest  22/05/2024
 Wij hebben een multiplayer game en hierdoor vallen de usertest die bij elkaar staan als 1 game die gespeeld werd. Maar sommige usertest waren niet bruikbaar genoeg of waren corrupt gegaan. Dit zijn onze beste Usertesten. Wij hadden ook feedback gekregen na onze eerste en tweede usertest die staat onder de videos. Wij hebben de eerste 2 usertesten dezelfde mensen. Sommige mensen wouden geen webcam hebben dus had je alleen geluid en geen emotie.
 
 Eerste game test
+
 https://youtu.be/bDkxsfPMatI
 
 https://youtu.be/-mSXSNytWCs
@@ -12,6 +13,7 @@ https://youtu.be/-mSXSNytWCs
 https://youtu.be/UnK7UU1AcOk
 
 Tweede game Test
+
 https://youtu.be/-Y9wVdR4IOA
 
 https://youtu.be/lFagtJn36FA
@@ -40,6 +42,7 @@ Een van de bunnies heeft geen animaties. (host)
 Wij hadden deze feedback toegevoegd aan onze game en daarna een nieuwe Usertest gemaakt die dus hieronder staan.
 
 Derde Test
+
 https://youtu.be/jiSzh-cXGwk
 
 https://youtu.be/3kFO8KKJFJQ
