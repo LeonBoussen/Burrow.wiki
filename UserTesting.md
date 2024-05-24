@@ -64,7 +64,14 @@ https://youtu.be/jiSzh-cXGwk
 
 https://youtu.be/3kFO8KKJFJQ
 
-De feedback hiervan was alleen de lagg die we hadden en dan nog iets met dat de items iets duidelijker moesten.
+De lagg die we hadden en dan nog iets met dat de items iets duidelijker moesten.
+
 Voor de rest vonden ze de art mooi en speelde de game gewoon goed en vonden ze het ook leuk.
-De style paste goed bij het spel, De props waren mooi. De movement voelde goed.
+
+De style paste goed bij het spel. 
+
+De props waren mooi. 
+
+De movement voelde goed.
+
 Het samenwerken systeem vonden ze leuk hoe dat werkte en communicatie is daardoor leuk.
