@@ -35,6 +35,9 @@ Wij hebben het pickup systeem gebouwd met een `For Each Loop` waarin wij een `Ar
 ![Pickup](https://github.com/LeonBoussen/Burrow/assets/70941003/b5b37cf8-deae-4bd0-b148-5143e5a0e790)
 
 ## DropSystem
+
+Bij ons DropSystem heb wij gedaan het moment dat je op E klikt dan laat de player het item los, dit doen we door de
+
 ![Drop](https://github.com/LeonBoussen/Burrow/assets/70941003/9c52f12c-ff63-42e1-8b8e-610d38972ce9)
 
 ## OutOfBounce System
